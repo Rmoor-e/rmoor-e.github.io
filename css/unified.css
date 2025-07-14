@@ -53,9 +53,28 @@ h3 {
     font-size: 18pt;
 }
 
+
+/* Style for inline code */
 code {
-    font-family: monospace;
+    font-family: monospace; /* Use a generic monospace font */
+    background-color: #f4f4f4; /* Light background for contrast */
+    color: #333; /* Dark text color */
+    padding: 2px 4px; /* Padding around the text */
+    border-radius: 10px; /* Slightly smaller rounded corners */
+    font-size: 1.2em; /* Increase the size of the arrow */
+
 }
+
+/* Style for code blocks */
+pre {
+    font-family: monospace; /* Use a generic monospace font */
+    background-color: #f4f4f4; /* Dark background for code blocks */
+    padding: 10px; /* Reduced padding */
+    overflow-x: auto; /* Horizontal scroll for long lines */
+    white-space: pre; /* Preserve whitespace */
+    overflow-x: auto; /* Enable horizontal scrolling */
+}
+
 
 p {
     text-align: justify;
@@ -330,3 +349,7 @@ button:active {
     object-fit: cover; /* Ensure the image covers the area */
 }
 
+div.footnotes {
+    text-align: left !important; /* Align text to the left */
+    /* You can add any other styles you want for the footnotes here */
+}
