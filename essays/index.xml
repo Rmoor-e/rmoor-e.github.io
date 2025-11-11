@@ -6,8 +6,15 @@
     <description>Recent content in Essays on Robert J. Moore</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 04 Nov 2025 15:51:49 -0400</lastBuildDate>
+    <lastBuildDate>Tue, 11 Nov 2025 09:48:38 -0400</lastBuildDate>
     <atom:link href="https://rmoor-e.github.io/essays/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Patient Privacy</title>
+      <link>https://rmoor-e.github.io/essays/patient-privacy/</link>
+      <pubDate>Tue, 11 Nov 2025 09:48:38 -0400</pubDate>
+      <guid>https://rmoor-e.github.io/essays/patient-privacy/</guid>
+      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;There&amp;rsquo;s this project named OPOR that is rolling out in Nova Scotia&amp;mdash;One Patient, One Record. I&amp;rsquo;m not a fan of how the plan is to be implemented. Shortly, I have to do a research project for school, and given my love of self-hosted, free and open source technology, I wanted to do my project on rolling out a free and open source software that was already made decades ago; however, I would have suited it for my province instead of the province in which it was originally made.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Minimal Youtubers</title>
       <link>https://rmoor-e.github.io/essays/minimal-youtubers/</link>
@@ -28,13 +35,6 @@
       <pubDate>Wed, 18 Jun 2025 19:35:49 -0300</pubDate>
       <guid>https://rmoor-e.github.io/essays/ai-vs-md/</guid>
       <description>&lt;h2 id=&#34;introduction&#34;&gt;Introduction&lt;/h2&gt;&#xA;&lt;p&gt;Artificial Intelligence (AI) is rapidly over-taking organic cognitive power.&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; The online, and physical landscape has been everchanging since the popularization of Large Language Models (LLMs). AI can be seen as a logorithm of yes&amp;ndash;no, or true&amp;ndash;false, statements that sequentially result in some output. This is a gross simplification of the true math involved in constructing A.I. to its known performance.&lt;sup id=&#34;fnref:2&#34;&gt;&lt;a href=&#34;#fn:2&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;2&lt;/a&gt;&lt;/sup&gt; LLMs are, as in the name: large. The language model side of the LLM operates on the language(s) we use: common parlance, or technical language. Of course, medicine (MD, or PhD) is a broad scope of practice that encompases the known, and unknown, human body affects.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title></title>
-      <link>https://rmoor-e.github.io/essays/minimalism/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://rmoor-e.github.io/essays/minimalism/</guid>
-      <description>&lt;div id=&#34;outline-container-headline-1&#34; class=&#34;outline-2&#34;&gt;&#xA;&lt;h2 id=&#34;headline-1&#34;&gt;&#xA;Introduction&#xA;&lt;/h2&gt;&#xA;&lt;div id=&#34;outline-text-headline-1&#34; class=&#34;outline-text-2&#34;&gt;&#xA;&lt;p&gt;&#xA;Minimalism has become a growing trend in peoples lives. What was once seen as an empoverished life, has become desirable among those who can afford lavish, or even modest living. Minimalism can be defined as a way of living, or a worldview, that objects should be &amp;#34;multi-tool&amp;#34; like, in the sense that one object can achieve many different ends. One internet personality, Felix PewDiePie, noted that &amp;#34;everything is a bowl,&amp;#34; when citing the philosophy of Diogenes. Others, such as Joshua Blais, and Luke Smith, have noted the same &amp;#34;bowls&amp;#34; in their lives and have, since their acknowledgement, led a different life of minimalism across several domains: social, entertainment, didactics, things seen and unseen such as religion, and many more. This essay seeks to associate commonalities across these three people mentioned. This essay aims to reach a conclusion of a &amp;#34;minimalism to religious pipeline,&amp;#34; as it is well-known that religious people tend to live ascetic lifestyles. Likewise, general affect in a bipolar method will be appraised: happiness, such as gladness and fortitude in their minimalist journey; sadness, such as dissatisfaction and malaise about their minimalist choices.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
