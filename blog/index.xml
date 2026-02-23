@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Blog on Robert J. Moore</title>
-    <link>http://localhost:1313/blog/</link>
+    <link>https://rmoor-e.github.io/blog/</link>
     <description>Recent content in Blog on Robert J. Moore</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Mon, 23 Feb 2026 18:21:35 -0400</lastBuildDate>
-    <atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://rmoor-e.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Eagleview</title>
-      <link>http://localhost:1313/blog/eagleview/</link>
+      <link>https://rmoor-e.github.io/blog/eagleview/</link>
       <pubDate>Mon, 23 Feb 2026 18:21:35 -0400</pubDate>
-      <guid>http://localhost:1313/blog/eagleview/</guid>
+      <guid>https://rmoor-e.github.io/blog/eagleview/</guid>
       <description>&lt;h2 id=&#34;the-unit&#34;&gt;The Unit&lt;/h2&gt;&#xA;&lt;p&gt;I bought an Eagleview ultrasound machine. It&amp;rsquo;s wireless, with no ports for charging. A classmate and I ordered them after finding out that they don&amp;rsquo;t charge subscription(s) for their software. Others, such as Butterfly, charge a subscription. Of course, the Butterfly people also include AI.&lt;/p&gt;&#xA;&lt;p&gt;The story goes that my classmate and I ordered the machines (one each) to his sister&amp;rsquo;s house in the USA because the seller &lt;a href=&#34;https://geteagleview.com&#34;&gt;Get Eagleview Website&lt;/a&gt; didn&amp;rsquo;t ship to Canada.&lt;/p&gt;</description>
     </item>
   </channel>
