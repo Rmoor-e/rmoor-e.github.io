@@ -1,31 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Blog on Robert J. Moore</title>
-		<link>http://localhost:6942/blog/</link>
-		<description>Recent content in Blog on Robert J. Moore</description>
-		<generator>Hugo</generator>
-		<language>en-us</language>
-		
-		
-		
-		
-			<lastBuildDate>Sat, 07 Mar 2026 11:09:34 -0400</lastBuildDate>
-		
-			<atom:link href="http://localhost:6942/blog/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>Anki Med 1</title>
-				<link>http://localhost:6942/blog/anki-med1/</link>
-				<pubDate>Sat, 07 Mar 2026 11:09:34 -0400</pubDate>
-				<guid>http://localhost:6942/blog/anki-med1/</guid>
-				<description>&lt;p&gt;I&amp;rsquo;ve been using Anki for all of first year. As I write this, my exam for &lt;strong&gt;Metabolism 1&lt;/strong&gt; is in 6 days. I think I&amp;rsquo;m ready to write.&lt;/p&gt;&#xA;&lt;p&gt;There&amp;rsquo;s Host Defence, too, which was my last big exam. For Host Defence, I studied 40.18 hours, and had 69% retention according to Anki&amp;rsquo;s &lt;em&gt;Stats&lt;/em&gt; page. For &lt;em&gt;Metabolism 1&lt;/em&gt;, I have 63.35 hours studied with 82% retention.&lt;/p&gt;&#xA;&lt;p&gt;Once Med 1 is over, I will be uploading my deck to my Proton Drive account, and then linking it here. I like how I made the decks. They all are exact replicas of the lecture slides. It doesn&amp;rsquo;t perfectly line up because I would skip review sessions that students or professors would do for us. I don&amp;rsquo;t find them helpful compared to studying an extra hour. I&amp;rsquo;m also always exhausted from school, home life, and studying. So, I have to think of what&amp;rsquo;s sustainable instead of what &lt;em&gt;looks good&lt;/em&gt; to other people.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Eagleview</title>
-				<link>http://localhost:6942/blog/eagleview/</link>
-				<pubDate>Mon, 23 Feb 2026 18:21:35 -0400</pubDate>
-				<guid>http://localhost:6942/blog/eagleview/</guid>
-				<description>&lt;h2 id=&#34;the-unit&#34;&gt;The Unit&lt;/h2&gt;&#xA;&lt;p&gt;I bought an Eagleview ultrasound machine. It&amp;rsquo;s wireless, with no ports for charging. A classmate and I ordered them after finding out that they don&amp;rsquo;t charge subscription(s) for their software. Others, such as Butterfly, charge a subscription. Of course, the Butterfly people also include AI.&lt;/p&gt;&#xA;&lt;p&gt;The story goes that my classmate and I ordered the machines (one each) to his sister&amp;rsquo;s house in the USA because the seller &lt;a href=&#34;https://geteagleview.com&#34;&gt;Get Eagleview Website&lt;/a&gt; didn&amp;rsquo;t ship to Canada.&lt;/p&gt;</description>
-			</item>
-	</channel>
+  <channel>
+    <title>Blog on Robert J. Moore</title>
+    <link>https://rjmoore.cx/blog/</link>
+    <description>Recent content in Blog on Robert J. Moore</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 07 Mar 2026 11:09:34 -0400</lastBuildDate>
+    <atom:link href="https://rjmoore.cx/blog/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Anki Med 1</title>
+      <link>https://rjmoore.cx/blog/anki-med1/</link>
+      <pubDate>Sat, 07 Mar 2026 11:09:34 -0400</pubDate>
+      <guid>https://rjmoore.cx/blog/anki-med1/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;ve been using Anki for all of first year. As I write this, my exam for &lt;strong&gt;Metabolism 1&lt;/strong&gt; is in 6 days. I think I&amp;rsquo;m ready to write.&lt;/p&gt;&#xA;&lt;p&gt;There&amp;rsquo;s Host Defence, too, which was my last big exam. For Host Defence, I studied 40.18 hours, and had 69% retention according to Anki&amp;rsquo;s &lt;em&gt;Stats&lt;/em&gt; page. For &lt;em&gt;Metabolism 1&lt;/em&gt;, I have 63.35 hours studied with 82% retention.&lt;/p&gt;&#xA;&lt;p&gt;Once Med 1 is over, I will be uploading my deck to my Proton Drive account, and then linking it here. I like how I made the decks. They all are exact replicas of the lecture slides. It doesn&amp;rsquo;t perfectly line up because I would skip review sessions that students or professors would do for us. I don&amp;rsquo;t find them helpful compared to studying an extra hour. I&amp;rsquo;m also always exhausted from school, home life, and studying. So, I have to think of what&amp;rsquo;s sustainable instead of what &lt;em&gt;looks good&lt;/em&gt; to other people.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Eagleview</title>
+      <link>https://rjmoore.cx/blog/eagleview/</link>
+      <pubDate>Mon, 23 Feb 2026 18:21:35 -0400</pubDate>
+      <guid>https://rjmoore.cx/blog/eagleview/</guid>
+      <description>&lt;h2 id=&#34;the-unit&#34;&gt;The Unit&lt;/h2&gt;&#xA;&lt;p&gt;I bought an Eagleview ultrasound machine. It&amp;rsquo;s wireless, with no ports for charging. A classmate and I ordered them after finding out that they don&amp;rsquo;t charge subscription(s) for their software. Others, such as Butterfly, charge a subscription. Of course, the Butterfly people also include AI.&lt;/p&gt;&#xA;&lt;p&gt;The story goes that my classmate and I ordered the machines (one each) to his sister&amp;rsquo;s house in the USA because the seller &lt;a href=&#34;https://geteagleview.com&#34;&gt;Get Eagleview Website&lt;/a&gt; didn&amp;rsquo;t ship to Canada.&lt;/p&gt;</description>
+    </item>
+  </channel>
 </rss>

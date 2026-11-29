@@ -84,6 +84,7 @@ body {
 /* Optional: Style the headings */
 h1, h2, h3, h4, h5{
     text-align: center;
+    clear: both; /* Keep headings out of the side of floated photos */
 }
 
 .post-meta {
@@ -165,8 +166,21 @@ div.image3 img {
     padding: 10px 0; /* Padding for spacing */
 }
 
-img.work1, img.work2 {
-	width: 10em; /* FIX LATER */
+/* Textbook wrap: work1 = left, work2 = right, text flows around.
+   Rounded corners on the outer (page-edge) side only — old textbook plate style */
+img.work1 {
+	float: left;
+	width: clamp(220px, 48%, 420px);
+	margin: 0.25em 1.6em 1em 0;
+	border-radius: 12px 0 0 12px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+img.work2 {
+	float: right;
+	width: clamp(220px, 48%, 420px);
+	margin: 0.25em 0 1em 1.6em;
+	border-radius: 0 12px 12px 0;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
  img.typeset {
     width: 100%; /* Maintain aspect ratio */
@@ -193,4 +207,25 @@ pre {
 /* If you want to style the code tag specifically */
 code {
     color: #ffcc00; /* Optional: Change code text color */
+}
+
+/* ===== Responsive ===== */
+img { max-width: 100%; height: auto; } /* guard against wide photos bursting the column */
+
+@media (max-width: 720px) {
+    /* Reclaim the empty side columns */
+    .left-column, .right-column { display: none; }
+    .flex-container { padding: 10px; }
+
+    /* Reserve a right-hand gutter so the fixed psy-quil never sits
+       on top of text, and text never runs underneath it */
+    .page-content { padding-right: 84px; }
+    div.image3 img { width: 64px; }
+
+    /* Textbook wrap still, just tighter */
+    img.work1, img.work2 { width: 55%; }
+    img.work1 { margin: 0 14px 14px 0; }
+    img.work2 { margin: 0 0 14px 14px; }
+
+    .topnav a { padding: 6px 10px; margin: 3px; }
 }
