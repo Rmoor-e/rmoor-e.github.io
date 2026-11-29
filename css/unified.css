@@ -229,3 +229,56 @@ img { max-width: 100%; height: auto; } /* guard against wide photos bursting the
 
     .topnav a { padding: 6px 10px; margin: 3px; }
 }
+
+.byline {
+    text-align: center;
+    color: #9fd6d2; /* pale accent, matches site */
+    font-size: 0.9em;
+    margin-top: -10px;
+}
+
+/* Cookbook */
+.recipebox {
+    border: 1px solid rgba(255, 255, 255, 0.4); /* Box outline */
+    border-radius: 10px;
+    padding: 14px 22px;
+    margin: 24px 0;
+}
+
+.recipebox p { margin: 8px 0; }
+.recipebox ul { margin: 4px 0 10px 22px; }
+.rb-label { margin-top: 14px; }
+
+.multicol {
+    display: grid; /* Two columns, like the print version */
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    margin: 20px 0;
+}
+
+.toc {
+    border: none; /* No box; two plain columns of underlined links */
+    padding: 0;
+    margin: 20px 0 30px;
+    columns: 2;
+    column-gap: 44px;
+}
+
+.toc ul { list-style: none; margin-left: 0; }
+
+.toc a {
+    display: inline;
+    border: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    text-decoration: underline;
+    color: white;
+}
+
+.toc a:hover { background-color: transparent; color: white; }
+
+@media (max-width: 720px) {
+    .multicol { grid-template-columns: 1fr; }
+    .toc { columns: 1; }
+}
