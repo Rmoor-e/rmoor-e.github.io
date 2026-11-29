@@ -282,3 +282,17 @@ img { max-width: 100%; height: auto; } /* guard against wide photos bursting the
     .multicol { grid-template-columns: 1fr; }
     .toc { columns: 1; }
 }
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    margin: 18px auto;
+}
+
+th, td {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    padding: 6px 14px;
+    text-align: center;
+}
+
+th { font-weight: bold; }
