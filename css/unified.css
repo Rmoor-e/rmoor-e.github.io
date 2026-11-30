@@ -212,6 +212,9 @@ code {
 /* ===== Responsive ===== */
 img { max-width: 100%; height: auto; } /* guard against wide photos bursting the column */
 
+/* psy-quil mark: black ink barely reads on the navy-teal gradient; invert to a chalk-white */
+.image3 img { filter: invert(1) brightness(1.1) opacity(0.85); }
+
 @media (max-width: 720px) {
     /* Reclaim the empty side columns */
     .left-column, .right-column { display: none; }
