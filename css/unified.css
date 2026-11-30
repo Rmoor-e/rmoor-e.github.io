@@ -172,14 +172,14 @@ img.work1 {
 	float: left;
 	width: clamp(220px, 48%, 420px);
 	margin: 0.25em 1.6em 1em 0;
-	border-radius: 12px 0 0 12px;
+	border-radius: 12px;
 	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
 img.work2 {
 	float: right;
 	width: clamp(220px, 48%, 420px);
 	margin: 0.25em 0 1em 1.6em;
-	border-radius: 0 12px 12px 0;
+	border-radius: 12px;
 	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
 }
  img.typeset {
@@ -213,7 +213,7 @@ code {
 img { max-width: 100%; height: auto; } /* guard against wide photos bursting the column */
 
 /* psy-quil mark: black ink barely reads on the navy-teal gradient; invert to a chalk-white */
-.image3 img { filter: invert(1) brightness(1.1) opacity(0.85); }
+.image3 img { filter: invert(1) brightness(1.25) opacity(1); }
 
 @media (max-width: 720px) {
     /* Reclaim the empty side columns */
@@ -299,3 +299,6 @@ th, td {
 }
 
 th { font-weight: bold; }
+
+/* plain inline links: opt out of the chip/pill look */
+.plain { border: none !important; padding: 0 !important; background: none !important; text-decoration: underline; }
