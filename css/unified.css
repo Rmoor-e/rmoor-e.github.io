@@ -213,7 +213,7 @@ code {
 img { max-width: 100%; height: auto; } /* guard against wide photos bursting the column */
 
 /* psy-quil mark: black ink barely reads on the navy-teal gradient; invert to a chalk-white */
-.image3 img { filter: invert(1) brightness(1.25) opacity(1); }
+.image3 img { filter: invert(1) brightness(1.35) drop-shadow(0 0 2px rgba(0,0,0,0.55)); }
 
 @media (max-width: 720px) {
     /* Reclaim the empty side columns */
