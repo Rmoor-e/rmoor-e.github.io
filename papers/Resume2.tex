@@ -5,7 +5,7 @@
 \usepackage[latin9]{inputenc}
 \setcounter{secnumdepth}{0}
 \usepackage[a4paper]{geometry}
-\geometry{verbose,tmargin=0.75cm,bmargin=1.5cm,lmargin=1.5cm,rmargin=1.5cm}
+\geometry{verbose,tmargin=0.75cm,bmargin=1.0cm,lmargin=1.5cm,rmargin=1.5cm}
 
 \makeatletter
 
@@ -15,7 +15,7 @@
 \moderncvstyle{classic}
 \moderncvcolor{burgundy}
 \moderncvicons{awesome}
-\setlength{\hintscolumnwidth}{3cm}
+\setlength{\hintscolumnwidth}{2.7cm}
 \renewcommand{\pdfpagemode}{UseOutlines}
 
 \name{Robert}{J.~Moore}
@@ -23,8 +23,8 @@
 % \address{163~Centerville Rd.}{B1E~1A6,~Reserve~Mines}{Nova Scotia,~Canada}
 % \phone[mobile]{+1-(782)-882-3444}
 \email{rob@rjmoore.cx}
-%\social[github]{https://rjmoore.cx/} % no logo on his own domain; psyquil mark rejected as ugly at icon size
-\extrainfo{\href{https://rjmoore.cx/}{rjmoore.cx}}
+\social[github]{https://rjmoore.cx/}
+\renewcommand*{\githubsocialsymbol}{{\color{github}\raisebox{-0.2ex}[0pt][0pt]{\includegraphics[height=1.45ex]{psyquil.pdf}}}~} % psyquil, vectorized via potrace
 %\photo[80pt][0.5pt]{CV-image.png}
 
 \quote{Ex Corde}
@@ -35,8 +35,9 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
 % Added by lyx2lyx
-\setlength{\parskip}{\medskipamount}
+\setlength{\parskip}{6pt plus 1pt minus 1pt} % tightened to hold the two-page promise
 \setlength{\parindent}{0pt}
+\linespread{0.97} % hair tighter to keep the whole document at two pages
 
 \makeatother
 
@@ -47,7 +48,7 @@
 
 \section{Scholastic Record}
 
-\cventry{2024\textendash Present}{Doctor of Medicine (MD) Candidate}{Dalhousie Medicine}{Halifax}{Nova Scotia, Canada}{Current: pre-clerkship MED~2.}
+\cventry{2025\textendash Present}{Doctor of Medicine (MD) Candidate, Class of 2029}{Dalhousie Medicine}{Halifax}{Nova Scotia, Canada}{Current: pre-clerkship MED~2.}
 
 \cventry{2018-2024}{Bachelor of Science in Psychology (Distinction)}{Dalhousie University}{Halifax}{Nova Scotia, Canada}{Minor: Creative Writing}
 
@@ -112,6 +113,8 @@
 \section{Volunteer Commitments}
 
 %\cventry{2021-2022}{Researcher, Consultant}{Canadian Federal Political Party}{Halifax}{Nova Scotia}{ Pursuasive writing, data analysis, and technology infrastructure research with deployments. }
+
+\cventry{March 2026}{Volunteer}{Canadian Blood Services --- Stem Cell Registry}{Nova Scotia}{}{}
 
 \cventry{2024\textendash Current}{Editing, and Publishing}{}{Halifax}{Nova Scotia}{{Prepared manuscripts for printing, and publishing. Bookbinding prototypes, and press-ready files. Various forms of editing: substantive, copy, and structural, to name a few.}}
 
@@ -211,7 +214,7 @@
 
 \section{Interests}
 
-\vspace{0.3cm}
+% no idea what this does
 
 
 \cvitem{Music}{Played guitar (self-taught), and sang, for crowds up to 100 people. Ecclesiastical choir trained}
@@ -255,10 +258,12 @@ with me over the years.}
 
 \section{Projects}
 \cvitem{Online Extremism Research}{Studying online extremism with large datasets. Subject of study is the infamous board \emph{/pol/} found at \emph{4chan.org}. Goals: 1) Identify fluctuations in sentiment analysis ante- and post-event; 2) Develop usable, tidied data for future research.}
+\cvitem{Personal Infrastructure}{Fully local voice-to-chart pipeline for the solo family practice: bedside capture, local transcription, grounding against owned clinical corpora, house-format composition --- no cloud at any step. Written up at rjmoore.cx/projects/personal-robot.}
 
 \section{Certificates}
 \cvitem{Pre-Hospital}{Large volume of continuing education through EMC/EHS. Available upon request.}
 \cvitem{Research}{\emph{Research Camp} from \emph{Dalhousie} certificate of completion. Available upon request.}
+\cvitem{Research Ethics}{TCPS~2: CORE 2022 (Panel on Research Ethics), certificate of completion, February 2026.}
 
 \section{Fellowships}
 \cvitem{WFNS}{Writers' Federation of Nova Scotia (2024).}
