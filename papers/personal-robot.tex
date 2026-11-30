@@ -49,6 +49,9 @@ Design constraints: (i)~no third-party service receives audio or text; (ii)~ever
 
 Every step runs on owned hardware on a private network. With the exception of the capture step's storage, the pipeline is functional with the internet disconnected.
 
+\section{Not a Scribe}
+The objection most often brought against AI scribes, by physicians who have tried them, is that they ``add or subtract rubbish'' --- inserting words never said, or dropping words that were. The objection is fair, and it applies to anything that composes from memory. The present pipeline does not. The transcript is embedded and cross-examined against the author's verified corpus (\S2, step 4), and mismatches are answered with a follow-up question rather than smoothed over. What remains of the failure mode is small and, critically, \emph{visible}: one transcript recorded a patient claiming that windmills were making power --- semantically absurd, and duly flagged as a probable mishearing. The patient had, in fact, said windmill. The system knew what it heard did not fit and said so. That flagging behaviour, not perfect transcription, is what makes the composed note signable: a scribe that never flags is not more accurate; it simply never reports its guesses. In operational use the deliverable is plain text --- full consult on a first encounter, SOAP note on follow-up --- the typeset page being the assignment's form rather than the chart's.
+
 \section{Time--Benefit Model}
 Let $d$ be working days per year, $N$ encounters per day, $t_{\mathrm{manual}}$ the conventionally typed documentation time per encounter, and $t_{\mathrm{review}}$ the review-and-sign time retained. Hours returned per year:
 \begin{equation}
@@ -77,7 +80,7 @@ vs.\ CMA recovery floor (199 h/yr)$^{\dagger}$ & $+45\%$ & $+189\%$ & $+381\%$\\
 $\dagger$The CMA floor counts only \emph{unnecessary} tasks removed; the pipeline additionally reclaims the necessary documentation it composes. The conservative column exceeds the floor of scribe users' own reported savings (245\,h/yr), which is the expected direction.
 \end{table}
 
-The exchange rate is favourable in kind as well as quantity: the machine performs the part of the occupation most prone to fatigue error, and performs it identically at 4:50\,pm as at 8:10\,am. The human retains the only step that requires a human --- the assessment a signature represents.
+The exchange rate is favourable in kind as well as quantity: the machine performs the part of the occupation most prone to fatigue error, and performs it identically at 4:50\,pm as at 8:10\,am. The model prices first encounters and follow-ups alike; in practice a follow-up is a SOAP note written against a chart that already carries the history --- nothing redone --- so the long-run load, machine and review both, falls below the table. The human retains the only step that requires a human --- the assessment a signature represents.
 
 \section{Revenue Integrity: Billing and the Audit}
 The time model understates the return because it ignores money. The systematic review of outpatient billing practices identifies the causes of inaccurate billing: inadequate clinical documentation to support the level billed, and the absence of a feedback system to correct errors --- with lost reimbursement, investigations, and penalties as the consequences when a claim cannot be supported.\cite{billing} Documentation gaps are therefore a direct revenue leak: the service was delivered, but the note cannot carry the code.
