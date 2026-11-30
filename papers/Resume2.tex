@@ -5,7 +5,7 @@
 \usepackage[latin9]{inputenc}
 \setcounter{secnumdepth}{0}
 \usepackage[a4paper]{geometry}
-\geometry{verbose,tmargin=0.75cm,bmargin=1.0cm,lmargin=1.5cm,rmargin=1.5cm}
+\geometry{verbose,tmargin=0.75cm,bmargin=1.5cm,lmargin=1.5cm,rmargin=1.5cm}
 
 \makeatletter
 
@@ -15,7 +15,7 @@
 \moderncvstyle{classic}
 \moderncvcolor{burgundy}
 \moderncvicons{awesome}
-\setlength{\hintscolumnwidth}{2.7cm}
+\setlength{\hintscolumnwidth}{3cm} % back to 3cm so 'Cr. Non-Fiction' holds one line
 \renewcommand{\pdfpagemode}{UseOutlines}
 
 \name{Robert}{J.~Moore}
@@ -24,7 +24,7 @@
 % \phone[mobile]{+1-(782)-882-3444}
 \email{rob@rjmoore.cx}
 \social[github]{https://rjmoore.cx/}
-\renewcommand*{\githubsocialsymbol}{{\color{github}\raisebox{-0.2ex}[0pt][0pt]{\includegraphics[height=1.45ex]{psyquil.pdf}}}~} % psyquil, vectorized via potrace
+\renewcommand*{\githubsocialsymbol}{{\color{github}\raisebox{-0.25ex}[0pt][0pt]{\includegraphics[height=1.75ex]{psyquil.pdf}}}~} % psyquil, vectorized via potrace
 %\photo[80pt][0.5pt]{CV-image.png}
 
 \quote{Ex Corde}
@@ -35,9 +35,8 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
 % Added by lyx2lyx
-\setlength{\parskip}{6pt plus 1pt minus 1pt} % tightened to hold the two-page promise
+\setlength{\parskip}{\medskipamount}
 \setlength{\parindent}{0pt}
-\linespread{0.97} % hair tighter to keep the whole document at two pages
 
 \makeatother
 
@@ -48,9 +47,11 @@
 
 \section{Scholastic Record}
 
-\cventry{2025\textendash Present}{Doctor of Medicine (MD) Candidate, Class of 2029}{Dalhousie Medicine}{Halifax}{Nova Scotia, Canada}{Current: pre-clerkship MED~2.}
+\cventry{2025\textendash Present}{Doctor of Medicine (MD) Candidate, Class of 2029}{Dalhousie Medicine}{Halifax}{Nova Scotia, Canada}{}
+% detail: Current: pre-clerkship MED 2.
 
-\cventry{2018-2024}{Bachelor of Science in Psychology (Distinction)}{Dalhousie University}{Halifax}{Nova Scotia, Canada}{Minor: Creative Writing}
+\cventry{2018-2024}{Bachelor of Science in Psychology (Distinction)}{Dalhousie University}{Halifax}{Nova Scotia, Canada}{}
+% detail: Minor: Creative Writing.
 
 %\cventry{2015-2024}{Continuing Education}{Athabasca University}{Athabasca}{Alberta, Canada}{Supplemental education, and singular courses.}
 
@@ -58,7 +59,8 @@
 
 \section{Employment History}
 
-\cventry{2016-2018}{Primary Care Paramedic}{Emergency Medical Care Inc.}{Halifax}{Nova Scotia, Canada}{Casual, then full-time; Northern, Central, and Halifax coverage lines. Official preceptor and field instructor.}
+\cventry{2016-2018}{Primary Care Paramedic}{Emergency Medical Care Inc.}{Halifax}{Nova Scotia, Canada}{}
+% detail: Casual, then full-time; Northern, Central, and Halifax coverage lines. Official preceptor and field instructor.
 
 %\cvlistdoubleitem{Delivering care ranging from paliative to emergency, with special
 %event coverage and operations in hazerdous terrain.}{Stayed in constant communication with patients to continuously maintain
@@ -110,19 +112,25 @@
 %\vspace{0.5cm}
 
 
+%\newpage % balance moved to the Computer Skills break
+
 \section{Volunteer Commitments}
 
 %\cventry{2021-2022}{Researcher, Consultant}{Canadian Federal Political Party}{Halifax}{Nova Scotia}{ Pursuasive writing, data analysis, and technology infrastructure research with deployments. }
 
-\cventry{March 2026}{Volunteer}{Canadian Blood Services --- Stem Cell Registry}{Nova Scotia}{}{}
+\cventry{2024\textendash Current}{Editing, and Publishing}{}{Halifax}{Nova Scotia}{}
+% detail: Prepared manuscripts for printing, and publishing. Bookbinding prototypes, and press-ready files. Various forms of editing: substantive, copy, and structural, to name a few.
 
-\cventry{2024\textendash Current}{Editing, and Publishing}{}{Halifax}{Nova Scotia}{{Prepared manuscripts for printing, and publishing. Bookbinding prototypes, and press-ready files. Various forms of editing: substantive, copy, and structural, to name a few.}}
+\cventry{2015\textendash Current}{Private Tutor}{}{Halifax}{Nova Scotia}{}
+% detail: Free instruction to those seeking to learn art, or technology.
 
-\cventry{2015\textendash Current}{Private Tutor}{}{Halifax}{Nova Scotia}{Free instruction to those seeking to learn art, or technology.}
+\cventry{2011\textendash Current}{Logistics, and Assistant}{Sgt. James Patrick MacNeil Mixed Softball Tournament}{Glace Bay}{Nova Scotia}{}
+% detail: Raising funds for local graduates, in honour of a Canadian soldier who died while serving in Afghanistan.
 
-\cventry{2011\textendash Current}{Logistics, and Assistant}{Sgt. James Patrick MacNeil Mixed Softball Tournament}{Glace Bay}{Nova Scotia}{ Raising funds for local graduates, in honour of a Canadian soldier who died while serving in Afghanistan.}
+\cventry{March 2026}{Registrant}{Canadian Blood Services --- Stem Cell Registry}{Nova Scotia}{}{}
 
-\cventry{2016\textendash2018}{Research Appraiser}{Pre-hospital Evidence Based Practice: Dalhousie's Division of EMS Research}{Halifax}{Nova Scotia}{Appraised emerging research for altering current practices.}
+\cventry{2016\textendash2018}{Research Appraiser}{Pre-hospital Evidence Based Practice: Dalhousie's Division of EMS Research}{Halifax}{Nova Scotia}{}
+% detail: Appraised emerging research for altering current practices.
 
 \cventry{Before 2016}{Older Commitments}{}{Nova Scotia}{}{List available upon request.}
 
@@ -152,6 +160,8 @@
 %\cventry{2009-2011}{Assistant Coach}{Women's Hockey}{Glace Bay}{Nova Scotia}{Assisted coaching, organizing, and teaching a woman's hockey
 %team.}
 
+
+\newpage % balance pass: academic+employment+volunteer / skills+interests / publications onward
 
 \section{Computer Skills}
 
@@ -210,7 +220,7 @@
 %\cvlistdoubleitem{Stehoscope use}{ Placing supraglotic airway}
 %
 %\cvlistdoubleitem{Suturing}{ Placing OPA and NPAs}
-\newpage
+%\newpage % break moved up to balance the final page
 
 \section{Interests}
 
@@ -248,6 +258,8 @@ on a server. Adjacent skills learned: cybersecurity, networking, large data mana
 
 \cvitem{Videography}{Editing photos, or videos started in High School, and has developed
 with me over the years.}
+
+\newpage % break placed here so the final page carries Publications onward
 
 \section{Publications}
 
