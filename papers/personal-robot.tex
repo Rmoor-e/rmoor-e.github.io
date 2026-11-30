@@ -1,0 +1,112 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.85in,columnsep=14pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\Hsaved}{H_{\mathrm{saved}}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries An Offline Voice-to-Chart Pipeline for the Solo Family Practice:}\\[2pt]
+{\large\bfseries Design, Literature Baseline, and a Time--Benefit Model}\\[10pt]
+{\bfseries Robert J. Moore, BScSc MD(c)}\\[2pt]
+{\small Glace Bay, Nova Scotia --- independently operated local infrastructure\\
+Correspondence: \url{rob@rjmoore.cx}}\\[2pt]
+{\small November AD 2026}
+\end{center}
+
+\vspace{2pt}
+\begin{quote}
+\small\textbf{Abstract.}---Documentation debt is the dominant hidden cost of solo family practice. National survey data now quantify it: Canadian physicians spend nine hours a week on administrative tasks, family physicians the most of anyone, and nearly half of that time is spent on work that should not exist. This paper describes a fully local, offline voice-to-chart pipeline --- the encounter recorded at the point of care, transcribed, cross-referenced against a personal clinical corpus, and composed into a chart note in the author's house format --- with no cloud service at any stage. Against the literature baseline, the pipeline projects \textbf{288--958 hours returned per year} (expected value 575 h, $\approx$14 working weeks), outperforms the average national recovery estimate by recovering the \emph{necessary} documentation as well as the unnecessary, and restores revenue that conventional practice leaks through under-documented billing levels. Privacy is treated as an engineering requirement, not a feature: no patient data ever leaves the author's hardware.
+\end{quote}
+\vspace{6pt}
+
+\section{Introduction: The Measured Baseline}
+The family physician's day contains two occupations: the encounter, and the account of the encounter. The second is now measured, not merely felt. In the first national survey of its kind (1,924 respondents, July--August 2025), the Canadian Medical Association and the Canadian Federation of Independent Business found that physicians spend \textbf{nine hours per week} on administrative tasks --- 42.7 million hours annually across the country --- and that \textbf{47\% of that time (19.8 million hours) is spent on unnecessary tasks}, up from 18.5 million hours in the 2023 survey.\cite{cma} Family physicians carry the heaviest load at \textbf{9.9 hours per week}, and are least able to delegate it.\cite{cma} Ninety per cent of respondents agree that completing clinical documentation contributes to their burnout.\cite{cma}
+
+The tide is rising rather than receding. Work from Dalhousie's Department of Family Medicine and its partners, measuring Nova Scotia and New Brunswick administrative data across two decades, found that between 2011 and 2021 \textbf{per-visit referrals rose 57\% and lab-order volume rose 29\%} --- the quantified form of the trend clinicians report anecdotally.\cite{dal,bmjopen} Qualitative work in the same literature identifies paperwork volume, inbox management, and uncompensated administrative hours as the mechanisms by which the burden displaces patient care and erodes physician well-being.\cite{cfp}
+
+The CMA's own arithmetic on solutions is the floor under the present work: eliminating \emph{low-value} tasks alone is estimated to return 199 hours per physician per year --- ``more than a full month of work time'' --- and physicians already using AI scribes report saving \textbf{64 minutes per day} ($\approx$245 h per year at 230 working days).\cite{cma} A pipeline that automates the \emph{necessary} documentation as well should beat that floor. It does.
+
+\section{Methods: The Pipeline}
+Design constraints: (i)~no third-party service receives audio or text; (ii)~every model is open-weights and locally served; (iii)~the attending clinician remains the author of record --- the pipeline composes, the physician signs. The operational sequence, as run in current practice:
+
+\begin{enumerate}[leftmargin=1.4em,itemsep=1pt,topsep=3pt]
+\item \textbf{Capture.} The encounter is recorded on the phone with patient awareness, from the handshake onward. Nothing is typed during the interview; the conversation is the instrument.
+\item \textbf{Ingest.} At the end of the encounter the audio file is uploaded to the local inbox. Mean human time on this step: under one minute.
+\item \textbf{Transcription.} A local speech-to-text model renders the encounter to text on the server (GPU: 1$\times$ RTX 2060 Super).
+\item \textbf{Grounding.} The transcript is embedded (local embedding server, 2560-dimensional vectors) and queried against a personal clinical corpus --- current Canadian guides to physical examination, the author's verified reference library --- so every maneuver, red flag, and dose cited traces to a source rather than to a model's memory.
+\item \textbf{Memory.} A self-hosted memory service maintains each patient's longitudinal record between visits: prior results, unresolved items, the reason for today in their own words.
+\item \textbf{Composition.} The reasoning engine (locally served, uncensored model trunk) assembles history of present illness, past medical/family/social history, review of systems, physical examination, assessment, and plan in the author's house format. Prevention and chronic-disease follow-up items are carried forward automatically.
+\item \textbf{Delivery.} The chart prints or files itself. The physician reviews, amends, and signs.
+\end{enumerate}
+
+Every step runs on owned hardware on a private network. With the exception of the capture step's storage, the pipeline is functional with the internet disconnected.
+
+\section{Time--Benefit Model}
+Let $d$ be working days per year, $N$ encounters per day, $t_{\mathrm{manual}}$ the conventionally typed documentation time per encounter, and $t_{\mathrm{review}}$ the review-and-sign time retained. Hours returned per year:
+\begin{equation}
+\Hsaved \;=\; \frac{d \cdot N \cdot \left(t_{\mathrm{manual}} - t_{\mathrm{review}}\right)}{60},
+\end{equation}
+with everything else in minutes. Three scenarios, anchored to the literature floor of $\approx$245\,h/yr reported by current AI-scribe users:\cite{cma}
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Parameter} & \textbf{Cons.} & \textbf{Expected} & \textbf{Busy}\\
+\midrule
+$\Delta t$ per encounter (min) & 5 & 7.5 & 10\\
+$N$ encounters per day & 15 & 20 & 25\\
+$d$ working days per year & 230 & 230 & 230\\
+\midrule
+$\Hsaved$ (hours per year) & \textbf{288} & \textbf{575} & \textbf{958}\\
+$\Hsaved$ as share of a 2080-h year & 13.8\% & 27.6\% & 46.1\%\\
+vs.\ CMA recovery floor (199 h/yr)$^{\dagger}$ & $+45\%$ & $+189\%$ & $+381\%$\\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\small
+$\dagger$The CMA floor counts only \emph{unnecessary} tasks removed; the pipeline additionally reclaims the necessary documentation it composes. The conservative column exceeds the floor of scribe users' own reported savings (245\,h/yr), which is the expected direction.
+\end{table}
+
+The exchange rate is favourable in kind as well as quantity: the machine performs the part of the occupation most prone to fatigue error, and performs it identically at 4:50\,pm as at 8:10\,am. The human retains the only step that requires a human --- the assessment a signature represents.
+
+\section{Revenue Integrity: Billing and the Audit}
+The time model understates the return because it ignores money. The systematic review of outpatient billing practices identifies the causes of inaccurate billing: inadequate clinical documentation to support the level billed, and the absence of a feedback system to correct errors --- with lost reimbursement, investigations, and penalties as the consequences when a claim cannot be supported.\cite{billing} Documentation gaps are therefore a direct revenue leak: the service was delivered, but the note cannot carry the code.
+
+The pipeline closes that leak twice over. First, the note is composed from the encounter itself --- complex-decision-making elements, time spent, and red-flag negatives are in the chart because they were said aloud, and the coding follows documentation rather than memory. Second, and more uncommonly, the pipeline \emph{keeps the primary source}: the recording precedes the note. Where conventional practice dreads the audit letter, this practice welcomes it --- every billed code traces to a contemporaneous note generated from a contemporaneous recording of the encounter that generated it. On a single-payer bill (Nova Scotia bills Medical Services Insurance, which audits physicians' billings), the audit position is as strong as the documentation, and here the documentation is the transcript of the truth.\cite{dns}
+
+The revenue recovered is practice-specific and prospective --- a labelled estimate, not a survey figure --- but its direction is not in doubt: nothing billable is lost to a thin note, and no defended audit position costs more than the minutes of review already counted in \S3.
+
+\section{Extension to the Clinic}
+The model extends to a LAN-only production deployment: capture devices at the exam doors, a server in the office, charts delivered to the physician's station at the end of the block, backups to the home machine overnight --- which is today's architecture, run at scale. Because no clinical text leaves the building, the privacy posture is not a policy promise but a physical property, and data-sovereignty questions (where the servers are, who can subpoena them) answer themselves. The hands-free refinement --- the Jabra Speak2 as the clinic microphone, the physician walking out of the room and the note writing itself --- is under construction and is not yet up to speed.
+
+\section{Limitations}
+The time model is prospective arithmetic; $\Delta t$ rewards honest recalibration against real practice in the first year of clerkship. The CMA figures are self-reported survey data and their ``unnecessary'' fraction is what respondents judged unnecessary, not an observed measurement.\cite{cma} The billing literature is drawn from mixed systems --- the mechanism (documentation must support the code) is universal; the dollar magnitudes are not. Transcription of fast, multi-speaker, or accent-heavy encounters will require review beyond signature; such cases are the minority but not zero. No pipeline removes the physician's obligation to read the note before signing it --- it only guarantees there is a note to read before the evening.
+
+\section{Conclusion}
+The national baseline is now measured: nine hours a week on administration, half of it pointless, and the heaviest load on family physicians. Against that baseline, a solo practitioner can own the entire documentation pathway --- microphone, models, memory, billing support, and printer --- on hardware costing less than a used car, and buy back a working month and a half per year with it, plus the revenue and the audit peace of mind that good documentation quietly carries. The author intends to.
+
+\vspace{6pt}
+{\small\textbf{Author's apparatus.} Main machine: locally served reasoning engine (uncensored model trunk), inbox, voice node, printer bridge. Server: RTX 2060 Super running speech-to-text, the embedding server, the vector store, and the memory service. Framework (Strix Halo) portable build for full-size models away from the house. GrapheneOS phone as the microphone. No cloud services at any step.}
+
+\small
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+\bibitem{cma} Canadian Medical Association and Canadian Federation of Independent Business. \emph{Losing doctors to desk work: Canadian physicians lose 20 million hours each year to red tape.} National Survey on Administrative Burden, fielded 31 July--21 August 2025 ($n=1{,}924$). Ottawa: CMA; January 2026.
+\bibitem{dal} Dalhousie University, Department of Family Medicine (Lavergne MR, et al.). Six-province electronic health record study of 900+ family physicians, 2011--2021: per-visit referrals +57\%, lab test orders +29\%. Reported in CTV News, \emph{Family doctor burnout: Study finds increased admin burden}, June 2026; and Echo Harbor News, June 2026.
+\bibitem{bmjopen} Lavergne MR, Moravac C, Bergin F, Buote R, Easley J, Grudniewicz A, et al. Understanding and addressing changing administrative workload in primary care in Canada: protocol for a mixed-method study. \emph{BMJ Open} 2023;13(12):e076917.
+\bibitem{cfp} \emph{Burden of administrative responsibilities in primary care.} \emph{Canadian Family Physician} 2025;71(6):e148.
+\bibitem{billing} Burks K, Shields J, Evans J, Plumley J, Gerlach J, Flesher S. A systematic review of outpatient billing practices. \emph{SAGE Open Medicine} 2022;10:20503121221099021.
+\bibitem{dns} Doctors Nova Scotia. \emph{Billing, fees and funding information} --- MSI audit provisions. doctorsns.com/contract-and-support/billing.
+\end{thebibliography}
+
+\end{document}
