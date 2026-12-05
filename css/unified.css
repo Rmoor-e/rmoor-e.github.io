@@ -400,3 +400,12 @@ h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4
   div.image3 { bottom: 16px; right: 12px; padding: 5px 5px 1px; border-radius: 12px; border: 1px solid rgba(255,255,255,.4); background: rgba(2,14,32,.22); backdrop-filter: blur(12px) saturate(1.1); -webkit-backdrop-filter: blur(12px) saturate(1.1); }
   .print-link { bottom: 68px; right: 22px; border-radius: 12px; background: rgba(2,14,32,.22); backdrop-filter: blur(12px) saturate(1.1); -webkit-backdrop-filter: blur(12px) saturate(1.1); transform: scale(.92); }
 }
+
+/* ===== Flourishes (Dec 2026): progressive enhancements only ===== */
+@view-transition { navigation: auto; }
+.content { text-wrap: pretty; hanging-punctuation: first; }
+.dropcap > p:first-of-type::first-letter {
+    float: left; font-size: 3.1em; line-height: .82;
+    padding-right: .08em; padding-top: .06em; font-weight: bold;
+}
+@media print { .content { hanging-punctuation: normal; } }
