@@ -39,6 +39,9 @@ body {
     color: black; /* Change text color on hover */
 }
 
+body { overflow-wrap: break-word; } /* long URLs in footnotes must never push the column wide */
+a { overflow-wrap: anywhere; word-break: break-word; } /* runtime-tested at 390px: bare URLs are atomic words; anchors must break */
+
 /* Main Content Area */
 .page-content{
     flex: 1; /* Allow this section to grow */
@@ -51,6 +54,7 @@ body {
 
 /* Flex Container */
 .flex-container {
+    min-width: 0;
     display: flex; /* Use Flexbox for layout */
     justify-content: space-between; /* Space out the columns */
     align-items: stretch; /* Stretch columns to equal height */
@@ -69,6 +73,7 @@ body {
 /* Center Column */
 .center-column {
     flex: 1; /* Allow the center column to take more space */
+    min-width: 0; /* flex children default to min-content width — without this, a wide photo stretches the whole column past the viewport */
 	max-width: 800px;
     margin: 0px; /* Space around the center column */
     padding: 0px; /* Padding for content */
