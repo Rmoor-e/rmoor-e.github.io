@@ -302,3 +302,13 @@ th { font-weight: bold; }
 
 /* plain inline links: opt out of the chip/pill look */
 .plain { border: none !important; padding: 0 !important; background: none !important; text-decoration: underline; }
+
+/* Citation footnote links (essay superscripts): smaller numbers, tighter box, keep line rhythm. Added 2026-12-04 per Rob. */
+sup a {
+    font-size: 0.62em;
+    border-width: 1px;
+    padding: 0 2px;
+    margin: 0 1px;
+    border-radius: 2px;
+    line-height: 1;
+}
