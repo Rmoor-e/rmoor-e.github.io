@@ -312,3 +312,50 @@ sup a {
     border-radius: 2px;
     line-height: 1;
 }
+
+
+/* ── QoL additions (Dec 2026) ─────────────────────────────── */
+html { scroll-behavior: smooth; }
+
+@keyframes qol-blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+/* landing on a reference: the entry and its backlink breathe for 5s, then stop */
+.footnotes li:target,
+.footnotes li:target .footnote-backref { animation: qol-blink 1s ease-in-out 5; }
+/* and the same courtesy on the way back up into the text */
+sup:target { animation: qol-blink 1s ease-in-out 5; }
+
+.footnote-backref {
+    font-size: 0.62em; border-width: 1px; padding: 0 2px; margin: 0 2px 0 6px;
+    border-radius: 2px; line-height: 1; color: #9fb3b8; border-color: #9fb3b8; text-decoration: none;
+}
+
+@supports (animation-timeline: scroll()) {
+    #qol-progress {
+        position: fixed; top: 0; left: 0; right: 0; height: 2px; z-index: 999;
+        background: linear-gradient(90deg, #26595D, #9fd6c9);
+        transform-origin: 0 50%; transform: scaleX(0);
+        animation: qol-grow linear both; animation-timeline: scroll(root block);
+    }
+    @keyframes qol-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
+#qol-pop {
+    position: fixed; display: none; z-index: 1000; max-width: 340px;
+    background: #0b1c24; color: #e8e6df; border: 1px solid #2c4a52; border-radius: 3px;
+    padding: 8px 10px; font-size: 0.85em; line-height: 1.45; pointer-events: none;
+}
+
+.heading-anchor { border: 0 !important; padding: 0 4px !important; opacity: 0; transition: opacity .15s; font-size: .8em; }
+h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4:hover .heading-anchor { opacity: .6; }
+
+.see-also { font-size: .95em; margin-top: 2em; }
+.see-also hr { border: 0; border-top: 1px solid rgba(255,255,255,.18); margin-bottom: .8em; }
+
+@media print {
+    body { background: white !important; color: black !important; }
+    a { color: black !important; border: 0 !important; }
+    #qol-progress, #qol-pop, .image3, .nav-button, .back-button, nav, .heading-anchor { display: none !important; }
+    .footnotes li:target, .footnotes li:target .footnote-backref, sup:target { animation: none; }
+    .footnote-backref { color: #666 !important; border-color: #666 !important; }
+    /* images: sized for paper, not screen */
+    img { max-width: 3.2in !important; max-height: 4in !important; }
+}
