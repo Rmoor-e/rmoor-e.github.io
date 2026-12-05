@@ -408,4 +408,7 @@ h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4
     float: left; font-size: 3.1em; line-height: .82;
     padding-right: .08em; padding-top: .06em; font-weight: bold;
 }
+.content ol ol { list-style-type: lower-alpha; }
+.content ol ol ol { list-style-type: decimal; }
+.content li { margin: 2px 0; }
 @media print { .content { hanging-punctuation: normal; } }
