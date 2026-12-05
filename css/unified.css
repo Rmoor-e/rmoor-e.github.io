@@ -157,11 +157,6 @@ div.image3 {
     bottom: 0; /* Distance from the bottom */
     right: 0; /* Distance from the right */
     z-index: 1; /* Ensure it stays above other content */
-    padding: 10px; /* blur pad extends past the glyph */
-    border-top-left-radius: 18px;
-    background: rgba(2,14,32,.22); /* faint tint so the blur reads on bright scroll-throughs */
-    backdrop-filter: blur(12px) saturate(1.1);
-    -webkit-backdrop-filter: blur(12px) saturate(1.1);
 }
 
 div.image3 img {
@@ -235,7 +230,10 @@ img { max-width: 100%; height: auto; } /* guard against wide photos bursting the
        keep a small half-gutter so the mark rides mostly in blank margin. */
     .page-content { padding-left: 18px; padding-right: 18px; }
     div.image3 img { width: 54px; }
-    .print-link { transform: scale(.92); }
+    /* mobile only: text runs edge to edge and passes under the floating pair;
+       frosted glass keeps them readable over the scroll-through. Desktop unchanged. */
+    div.image3 { padding: 10px; border-top-left-radius: 18px; background: rgba(2,14,32,.22); backdrop-filter: blur(12px) saturate(1.1); -webkit-backdrop-filter: blur(12px) saturate(1.1); }
+    .print-link { transform: scale(.92); backdrop-filter: blur(10px) saturate(1.1); -webkit-backdrop-filter: blur(10px) saturate(1.1); }
 
     /* Textbook wrap still, just tighter */
     img.work1, img.work2 { width: 55%; }
@@ -391,8 +389,6 @@ h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4
 
 .print-link {
     position: fixed; right: 14px; bottom: 118px; z-index: 5;
-    backdrop-filter: blur(10px) saturate(1.1);
-    -webkit-backdrop-filter: blur(10px) saturate(1.1);
     font-size: .8em; opacity: .8; text-decoration: none;
     border: 1px solid rgba(255,255,255,.4); border-radius: 3px;
     padding: 3px 8px; background: rgba(2,14,32,.35);
