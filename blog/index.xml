@@ -1,33 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Blog on Robert J. Moore</title>
-    <link>https://rjmoore.cx/blog/</link>
-    <description>Recent content in Blog on Robert J. Moore</description>
-    <generator>Hugo</generator>
-    <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:45:00 -0400</lastBuildDate>
-    <atom:link href="https://rjmoore.cx/blog/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Anki Med 2</title>
-      <link>https://rjmoore.cx/blog/anki-med2/</link>
-      <pubDate>Sun, 29 Nov 2026 18:45:00 -0400</pubDate>
-      <guid>https://rjmoore.cx/blog/anki-med2/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;ve kept Anki going through Med 2 the same way I ran it through Med 1, and this post is the working version of &lt;a href=&#34;https://rjmoore.cx/blog/anki-med1/&#34;&gt;the last one&lt;/a&gt;: same pipeline, but treated as what it actually is&amp;mdash;a statistics project. The school year started in August and Med 2 is not finished, so every fitted number below is calibrated on &lt;strong&gt;Med 1 performance&lt;/strong&gt;&amp;mdash;the completed marks I posted, which are the only ground truth a fit can use. This post will be updated at the end of Med 2; scheduled update date: &lt;strong&gt;June 16, 2027&lt;/strong&gt; (three weeks after the last exam). Data comes from my nightly Anki pulls. Only my own ratings count (import and resync rows lie), case is normalized, deck paths are resolved per-unit, and no unit enters the fit with fewer than 50 graded reviews. Study hours are lifetime sums, so treat them as floors.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Anki Med 1</title>
-      <link>https://rjmoore.cx/blog/anki-med1/</link>
-      <pubDate>Sat, 07 Mar 2026 11:09:34 -0400</pubDate>
-      <guid>https://rjmoore.cx/blog/anki-med1/</guid>
-      <description>&lt;p&gt;I&amp;rsquo;ve been using Anki for all of first year. As I write this, my exam for &lt;strong&gt;Metabolism 1&lt;/strong&gt; is in 6 days. I think I&amp;rsquo;m ready to write.&lt;/p&gt;&#xA;&lt;p&gt;There&amp;rsquo;s Host Defence, too, which was my last big exam. For Host Defence, I studied 40.18 hours, and had 69% retention according to Anki&amp;rsquo;s &lt;em&gt;Stats&lt;/em&gt; page. For &lt;em&gt;Metabolism 1&lt;/em&gt;, I have 63.35 hours studied with 82% retention.&lt;/p&gt;&#xA;&lt;p&gt;Once Med 1 is over, I will be uploading my deck to my Proton Drive account, and then linking it here. I like how I made the decks. They all are exact replicas of the lecture slides. It doesn&amp;rsquo;t perfectly line up because I would skip review sessions that students or professors would do for us. I don&amp;rsquo;t find them helpful compared to studying an extra hour. I&amp;rsquo;m also always exhausted from school, home life, and studying. So, I have to think of what&amp;rsquo;s sustainable instead of what &lt;em&gt;looks good&lt;/em&gt; to other people.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Eagleview</title>
-      <link>https://rjmoore.cx/blog/eagleview/</link>
-      <pubDate>Mon, 23 Feb 2026 18:21:35 -0400</pubDate>
-      <guid>https://rjmoore.cx/blog/eagleview/</guid>
-      <description>&lt;h2 id=&#34;the-unit&#34;&gt;The Unit&lt;/h2&gt;&#xA;&lt;p&gt;I bought an Eagleview ultrasound machine. It&amp;rsquo;s wireless, with no ports for charging. A classmate and I ordered them after finding out that they don&amp;rsquo;t charge subscription(s) for their software. Others, such as Butterfly, charge a subscription. Of course, the Butterfly people also include AI.&lt;/p&gt;&#xA;&lt;p&gt;The story goes that my classmate and I ordered the machines (one each) to his sister&amp;rsquo;s house in the USA because the seller &lt;a href=&#34;https://geteagleview.com&#34;&gt;Get Eagleview Website&lt;/a&gt; didn&amp;rsquo;t ship to Canada.&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog on Robert J. Moore</title><link>https://rjmoore.cx/blog/</link><description>Recent content in Blog on Robert J. Moore</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Sun, 29 Nov 2026 18:45:00 -0400</lastBuildDate><atom:link href="https://rjmoore.cx/blog/index.xml" rel="self" type="application/rss+xml"/><item><title>Anki Med 2</title><link>https://rjmoore.cx/blog/anki-med2/</link><pubDate>Sun, 29 Nov 2026 18:45:00 -0400</pubDate><guid>https://rjmoore.cx/blog/anki-med2/</guid><description>&lt;p>I&amp;rsquo;ve kept Anki going through Med 2 the same way I ran it through Med 1, and this post is the working version of &lt;a href="https://rjmoore.cx/blog/anki-med1/">the last one&lt;/a>: same pipeline, but treated as what it actually is&amp;mdash;a statistics project. The school year started in August and Med 2 is not finished, so every fitted number below is calibrated on &lt;strong>Med 1 performance&lt;/strong>&amp;mdash;the completed marks I posted, which are the only ground truth a fit can use. This post will be updated at the end of Med 2; scheduled update date: &lt;strong>June 16, 2027&lt;/strong> (three weeks after the last exam). Data comes from my nightly Anki pulls. Only my own ratings count (import and resync rows lie), case is normalized, deck paths are resolved per-unit, and no unit enters the fit with fewer than 50 graded reviews. Study hours are lifetime sums, so treat them as floors.&lt;/p></description></item><item><title>Anki Med 1</title><link>https://rjmoore.cx/blog/anki-med1/</link><pubDate>Sat, 07 Mar 2026 11:09:34 -0400</pubDate><guid>https://rjmoore.cx/blog/anki-med1/</guid><description>&lt;p>I&amp;rsquo;ve been using Anki for all of first year. As I write this, my exam for &lt;strong>Metabolism 1&lt;/strong> is in 6 days. I think I&amp;rsquo;m ready to write.&lt;/p>
+&lt;p>There&amp;rsquo;s Host Defence, too, which was my last big exam. For Host Defence, I studied 40.18 hours, and had 69% retention according to Anki&amp;rsquo;s &lt;em>Stats&lt;/em> page. For &lt;em>Metabolism 1&lt;/em>, I have 63.35 hours studied with 82% retention.&lt;/p>
+&lt;p>Once Med 1 is over, I will be uploading my deck to my Proton Drive account, and then linking it here. I like how I made the decks. They all are exact replicas of the lecture slides. It doesn&amp;rsquo;t perfectly line up because I would skip review sessions that students or professors would do for us. I don&amp;rsquo;t find them helpful compared to studying an extra hour. I&amp;rsquo;m also always exhausted from school, home life, and studying. So, I have to think of what&amp;rsquo;s sustainable instead of what &lt;em>looks good&lt;/em> to other people.&lt;/p></description></item><item><title>Eagleview</title><link>https://rjmoore.cx/blog/eagleview/</link><pubDate>Mon, 23 Feb 2026 18:21:35 -0400</pubDate><guid>https://rjmoore.cx/blog/eagleview/</guid><description>&lt;h2 id="the-unit">The Unit&lt;/h2>
+&lt;p>I bought an Eagleview ultrasound machine. It&amp;rsquo;s wireless, with no ports for charging. A classmate and I ordered them after finding out that they don&amp;rsquo;t charge subscription(s) for their software. Others, such as Butterfly, charge a subscription. Of course, the Butterfly people also include AI.&lt;/p>
+&lt;p>The story goes that my classmate and I ordered the machines (one each) to his sister&amp;rsquo;s house in the USA because the seller &lt;a href="https://geteagleview.com">Get Eagleview Website&lt;/a> didn&amp;rsquo;t ship to Canada.&lt;/p></description></item></channel></rss>
