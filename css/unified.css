@@ -232,8 +232,6 @@ img { max-width: 100%; height: auto; } /* guard against wide photos bursting the
     div.image3 img { width: 54px; }
     /* mobile only: text runs edge to edge and passes under the floating pair;
        frosted glass keeps them readable over the scroll-through. Desktop unchanged. */
-    div.image3 { padding: 10px; border-top-left-radius: 18px; background: rgba(2,14,32,.22); backdrop-filter: blur(12px) saturate(1.1); -webkit-backdrop-filter: blur(12px) saturate(1.1); }
-    .print-link { transform: scale(.92); backdrop-filter: blur(10px) saturate(1.1); -webkit-backdrop-filter: blur(10px) saturate(1.1); }
 
     /* Textbook wrap still, just tighter */
     img.work1, img.work2 { width: 55%; }
@@ -396,3 +394,9 @@ h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4
 .print-link:hover { opacity: 1; }
 @media (max-width:720px){ .print-link { bottom: 74px; } }
 @media print { .print-link { display:none; } }
+
+/* ===== Mobile floating pair (last word in cascade; desktop untouched) ===== */
+@media (max-width: 720px) {
+  div.image3 { bottom: 16px; right: 12px; padding: 5px 5px 1px; border-radius: 12px; border: 1px solid rgba(255,255,255,.4); background: rgba(2,14,32,.22); backdrop-filter: blur(12px) saturate(1.1); -webkit-backdrop-filter: blur(12px) saturate(1.1); }
+  .print-link { bottom: 92px; right: 22px; border-radius: 12px; background: rgba(2,14,32,.22); backdrop-filter: blur(12px) saturate(1.1); -webkit-backdrop-filter: blur(12px) saturate(1.1); transform: scale(.92); }
+}
