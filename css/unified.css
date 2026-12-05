@@ -317,6 +317,19 @@ sup a {
 /* ── QoL additions (Dec 2026) ─────────────────────────────── */
 html { scroll-behavior: smooth; }
 
+/* nav row spans the column: older flush-left, back centered, newer flush-right */
+.navigation-buttons {
+    display: grid; grid-template-columns: 1fr auto 1fr; align-items: baseline;
+    gap: 6px 14px; margin-top: 2.2em;
+}
+.navigation-buttons > a:nth-child(1) { justify-self: start; }
+.navigation-buttons > a:nth-child(2) { justify-self: center; }
+.navigation-buttons > a:nth-child(3) { justify-self: end; }
+@media (max-width: 720px) {
+    .navigation-buttons { display: block; text-align: center; }
+    .navigation-buttons > a { display: inline-block; margin: 4px 0; }
+}
+
 @keyframes qol-blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
 /* landing on a reference: the entry and its backlink breathe for 5s, then stop */
 .footnotes li:target,
@@ -359,3 +372,7 @@ h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4
     /* images: sized for paper, not screen */
     img { max-width: 3.2in !important; max-height: 4in !important; }
 }
+
+.navigation-buttons > a:nth-child(1),.navigation-buttons > span:nth-child(1){justify-self:start}
+.navigation-buttons > a:nth-child(2),.navigation-buttons > span:nth-child(2){justify-self:center}
+.navigation-buttons > a:nth-child(3),.navigation-buttons > span:nth-child(3){justify-self:end}
