@@ -1,0 +1,335 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{qcs}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{endnotes}
+\let\footnote\endnote
+\renewcommand{\makeenmark}{\textsuperscript{\theenmark}\hspace{0.6ex}}
+\renewcommand{\enotesize}{\small}
+\renewcommand{\notesname}{Notes}
+\usepackage[letterpaper,left=3.2cm,right=3.2cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black!60}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\newcommand{\titleset}[4]{\begin{center}{\LARGE\bfseries #1}\\[6pt]{#2}\\[6pt]{#3}\\[3pt]{\small\itshape #4}\end{center}\vspace{6pt}\hrule height 0.4pt\vspace{12pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\titleset{The Solid Witness}{2026-12-04}{Robert J. Moore}{rjmoore.cx}
+
+Testosterone translates to \emph{the solid witness}: the body's
+testimony, carried in the blood. This essay is about what has been
+happening to that testimony, and about who --- or what --- has been
+talking it down.
+
+The anchor study is from Boston. Three waves of randomly selected men,
+1,532 of them, measured from 1987 to 2004: testosterone fell with
+calendar year by an amount that age could not explain --- a decline
+larger than the aging decline itself, and not attributable to smoking or
+weight or the health data on hand\footnote{Travison, T. G., Araujo, A.
+  B., O'Donnell, A. B., Kupelian, V., \& McKinlay, J. B. (2007). A
+  population-level decline in serum testosterone levels in American men.
+  \emph{The Journal of Clinical Endocrinology \& Metabolism, 92}(1).
+  \url{https://pubmed.ncbi.nlm.nih.gov/17062768}}. Read that twice. The
+men were not getting older into the difference. They were being born
+into it.
+
+And Boston is not the whole map. Finnish men surveyed in 1972, 1977 and
+2002: men in their 60s born 1913--1922 ran 21.9 nmol/l; their
+age-matched grandsons-by-birth-year, 13.8\footnote{Perheentupa, A.,
+  Mäkinen, J., Laatikainen, T., Vierula, M., Skakkebaek, N. E.,
+  Andersson, A. M., \& Toppari, J. (2013). A cohort effect on serum
+  testosterone levels in Finnish men. \emph{European Journal of
+  Endocrinology, 168}(2). \url{https://pubmed.ncbi.nlm.nih.gov/23161753}}.
+Still significant after adjusting for body mass. The Israeli health
+system measured 102,334 men from 2006 to 2019 and found the same
+age-independent slide, obesity again unable to carry the
+explanation\footnote{Chodick, G., Epstein, S., \& Shalev, V. (2020).
+  Secular trends in testosterone --- findings from a large
+  state-mandated health care provider. \emph{Reproductive Biology and
+  Endocrinology, 18}. \url{https://pubmed.ncbi.nlm.nih.gov/32151259}}.
+American adolescents and young adults --- the group that should be at
+the top of the curve --- measured lower in the later survey cycles than
+the earlier ones, and the trend survived inside the normal-weight men
+alone\footnote{Lokeshwar, S. D., Patel, P., Fantus, R. J., Halpern, J.,
+  Chang, C., Kargi, A. Y., \& Ramasamy, R. (2021). Decline in serum
+  testosterone levels among adolescent and young adult men in the USA.
+  \emph{European Urology Focus, 7}(4).
+  \url{https://pubmed.ncbi.nlm.nih.gov/32081788}}. Then the giant: 1,256
+papers, 1,504 study groups, 1,064,891 men, and a significant negative
+slope of testosterone against the year it was measured\footnote{Santi,
+  D., Spaggiari, G., Furini, C., et al.~(2025). Temporal trends in serum
+  testosterone and luteinizing hormone levels indicate an ongoing
+  resetting of hypothalamic-pituitary-gonadal function in healthy men: A
+  systematic review. \emph{Journal of Endocrinological Investigation,
+  48}, 2721--2734.
+  \url{https://link.springer.com/article/10.1007/s40618-025-02671-9}}.
+
+Now the part they buried. In the Finnish data, the falling testosterone
+came paired with falling luteinizing hormone\footnote{Perheentupa, A.,
+  Mäkinen, J., Laatikainen, T., Vierula, M., Skakkebaek, N. E.,
+  Andersson, A. M., \& Toppari, J. (2013). A cohort effect on serum
+  testosterone levels in Finnish men. \emph{European Journal of
+  Endocrinology, 168}(2). \url{https://pubmed.ncbi.nlm.nih.gov/23161753}}.
+That is the scandal. The pituitary is supposed to shout when the gonad
+goes quiet, and the systematic review found the shout going down too,
+decade over decade --- the authors' own phrase for it is an ongoing
+resetting of hypothalamic-pituitary-gonadal function\footnote{Santi, D.,
+  Spaggiari, G., Furini, C., et al.~(2025). Temporal trends in serum
+  testosterone and luteinizing hormone levels indicate an ongoing
+  resetting of hypothalamic-pituitary-gonadal function in healthy men: A
+  systematic review. \emph{Journal of Endocrinological Investigation,
+  48}, 2721--2734.
+  \url{https://link.springer.com/article/10.1007/s40618-025-02671-9}}.
+The dial itself is being moved. Not the gauge. The dial. And here is the
+honest null I have to weigh against all of it: the baseline aging curve
+from the same Boston cohort says the body loses about 1 percent of total
+testosterone a year on its own, steeper within men than between
+them\footnote{Feldman, H. A., Longcope, C., Derby, C. A., Johannes, C.
+  B., Araujo, A. B., Coviello, A. D., Bremner, W. J., \& McKinlay, J. B.
+  (2002). Age trends in the level of serum testosterone and other
+  hormones in middle-aged men: Longitudinal results from the
+  Massachusetts Male Aging Study. \emph{The Journal of Clinical
+  Endocrinology \& Metabolism, 87}(2), 589--598.
+  \url{https://pubmed.ncbi.nlm.nih.gov/11836290}}. Every decline in this
+essay has to clear that hurdle first. The population ones
+do\footnote{Travison, T. G., Araujo, A. B., O'Donnell, A. B., Kupelian,
+  V., \& McKinlay, J. B. (2007). A population-level decline in serum
+  testosterone levels in American men. \emph{The Journal of Clinical
+  Endocrinology \& Metabolism, 92}(1).
+  \url{https://pubmed.ncbi.nlm.nih.gov/17062768}}\footnote{Santi, D.,
+  Spaggiari, G., Furini, C., et al.~(2025). Temporal trends in serum
+  testosterone and luteinizing hormone levels indicate an ongoing
+  resetting of hypothalamic-pituitary-gonadal function in healthy men: A
+  systematic review. \emph{Journal of Endocrinological Investigation,
+  48}, 2721--2734.
+  \url{https://link.springer.com/article/10.1007/s40618-025-02671-9}}.
+
+So what is turning the dial? This is where the pile gets plastic.
+Phthalates --- the family of softeners --- are worked into flexible PVC
+and personal-care products, and in the NHANES data of 2,208 Americans,
+the men, women and boys with the most phthalate in their urine had the
+least testosterone in their blood: a 24 to 34 percent drop in boys of 6
+to 12 for the DEHP metabolites, 10 to 24 percent in women of 40 to
+60\footnote{Thomas, L. (2014, August 18). Reduced testosterone tied to
+  chemical exposure. University of Michigan News.
+  \url{https://news.umich.edu/reduced-testosterone-tied-to-chemical-exposure}
+  --- reporting the study by Ferguson \& Meeker in the \emph{Journal of
+  Clinical Endocrinology \& Metabolism} (NHANES 2011--2012).}. The mouse
+labs point at the same cell. Polystyrene particles lodge in the testis
+within 1 day of exposure, cross the blood-testis barrier, inflame the
+tissue, and take sperm quality and testosterone down with
+them\footnote{Jin, H., Ma, T., Sha, X., Liu, Z., Zhou, Y., Meng, X.,
+  Chen, Y., Han, X., \& Ding, J. (2021). Polystyrene microplastics
+  induced male reproductive toxicity in mice. \emph{Journal of Hazardous
+  Materials, 401}, 123430.
+  \url{https://www.sciencedirect.com/science/article/abs/pii/S0304389420314199}}.
+The follow-up work says chronic exposure at mere environmental
+concentrations does the same thing, and names the wire cut: the LH
+receptor on the Leydig cell --- the cell that speaks the testimony ---
+downregulates its cAMP/PKA/StAR pathway, with particles found attached
+to and inside the cell itself\footnote{Jin, H., Yan, M., Pan, C., Liu,
+  Z., Sha, X., Jiang, C., et al.~(2021). Reproductive toxicity of
+  chronic exposure to polystyrene microplastics and the molecular
+  mechanism of decrease in testosterone levels in male mice. Preprint
+  (posted July 2021; review status at time of writing).
+  \url{https://www.researchsquare.com/article/rs-689230/v1}}. And the
+review literature adds the detail that matters for any house built out
+of plastic: the softeners are not chemically bonded to the polymer at
+all --- they are parked there, and parked things leave; they
+leach\footnote{Ullah, S., et al.~(2023). A review of the endocrine
+  disrupting effects of micro and nano plastic and their associated
+  chemicals in mammals. \emph{Frontiers in Endocrinology, 13}, 1084236.
+  \url{https://doi.org/10.3389/fendo.2022.1084236}}, and they ride in
+indoor dust\footnote{Dubey, I., Khan, S., \& Kushwaha, S. (2022).
+  Developmental and reproductive toxic effects of exposure to
+  microplastics: A review of associated signaling pathways.
+  \emph{Frontiers in Toxicology, 4}, 901798.
+  \url{https://www.frontiersin.org/journals/toxicology/articles/10.3389/ftox.2022.901798/full}}.
+
+The direct connection from these studies to vinyl flooring is this: DEHP
+and other phthalates have been used as plasticizers in flexible PVC, and
+phthalates can migrate from products into indoor dust and other exposure
+pathways. The testosterone studies measured overall exposure biomarkers,
+though --- not exposure specifically traced to a participant's flooring.
+So the evidence supports concern about phthalate exposure associated
+with plastic products. It does not isolate vinyl flooring as the cause.
+
+It gets closer to home than flooring. An endocrine society meeting
+poster --- Shanghai, girls with idiopathic precocious puberty --- found
+polystyrene, polyethylene and PVC in their blood at detection rates
+above 95 percent, with PE and PVC significantly raised in the girls who
+matured early and correlated with progesterone and cortisol\footnote{Yin,
+  X., Zang, S., \& Li, P. (2024). Analysis of serum microplastics in
+  girls with precocious puberty and its correlation with steroid
+  hormones. \emph{ESPE Abstracts, 98}, P2-374 (62nd Annual ESPE
+  Congress; conference abstract, not peer-reviewed).
+  \url{https://abstracts.eurospe.org/hrp/0098/hrp0098p2-374}}. Then the
+authors gavage PE and PVC to young female rats for 2 weeks, and puberty
+came on early, with plastic found in the brain and the ovary\footnote{Yin,
+  X., Zang, S., \& Li, P. (2024). Analysis of serum microplastics in
+  girls with precocious puberty and its correlation with steroid
+  hormones. \emph{ESPE Abstracts, 98}, P2-374 (62nd Annual ESPE
+  Congress; conference abstract, not peer-reviewed).
+  \url{https://abstracts.eurospe.org/hrp/0098/hrp0098p2-374}}.
+Microplastics in the blood of children, measured next to the hormones
+that decide when childhood ends. A meeting abstract is not a verdict. It
+is weather, and the weather is the same direction as the Boston wind.
+
+And now the paper I have been saving in this set, because this is where
+the rooms connect. In 2025 an experiment dosed 136 healthy men with
+testosterone or placebo. Before any dosing: the weakly affiliated
+Democrats already ran 19 percent higher in basal testosterone than the
+men who identified strongly\footnote{Alogaily, R., Zahedzadeh, G., Pyle,
+  K. V., Johnson, C. J., \& Zak, P. J. (2025). Testosterone
+  administration induces a red shift in Democrats. \emph{Brain and
+  Behavior, 15}, e70651. \url{https://pubmed.ncbi.nlm.nih.gov/40619991}}.
+After: the weak Democrats who got the hormone dropped their party
+attachment by 12 percent and reported 45 percent warmer feelings toward
+the Republican candidates for president, while the strong Democrats did
+not move and no Republicans moved at all\footnote{Alogaily, R.,
+  Zahedzadeh, G., Pyle, K. V., Johnson, C. J., \& Zak, P. J. (2025).
+  Testosterone administration induces a red shift in Democrats.
+  \emph{Brain and Behavior, 15}, e70651.
+  \url{https://pubmed.ncbi.nlm.nih.gov/40619991}}. Testosterone did not
+make anyone conservative. It made the weak men movable --- it is the
+hormone of crossing a room you thought was locked, and the room they
+crossed was a building full of people who vote the other way.
+
+The sociologists measured the building in 2016. Education had become the
+rift: 31 percent of postgraduates were consistently liberal, up from 7
+percent in 1994, while among the Americans with a high school diploma or
+less only 5 percent were consistently liberal and nearly half sat in the
+mixed middle\footnote{Pew Research Center. (2016, April 26). A wider
+  ideological gap between more and less educated adults.
+  \url{https://www.pewresearch.org/politics/2016-04-26/a-wider-ideological-gap-between-more-and-less-educated-adults}}.
+The parties had sorted themselves by how many years you sat in
+classrooms --- sorting, mind, not conversion.
+
+But a professor would retort: this isn't self-evident, and the bridge
+leaks. The hormone moved weak Democrats warm toward Republicans --- so
+if the cohorts are running on less of it, the young should be stiffer,
+not more movable, and Pew measures them as the most ideologically
+consistent cohort on record\footnote{Pew Research Center. (2016, April
+  26). A wider ideological gap between more and less educated adults.
+  \url{https://www.pewresearch.org/politics/2016-04-26/a-wider-ideological-gap-between-more-and-less-educated-adults}}.
+I cash that out honestly: none of these studies says a decline in
+testosterone moves anybody left or right. One subgroup, one session, one
+notch --- that is the whole experimental warrant for the politics in
+this essay. What can be stacked without cheating is this. Men now arrive
+at middle age with less of the hormone the labs can now show does
+something at the ballot box\footnote{Alogaily, R., Zahedzadeh, G., Pyle,
+  K. V., Johnson, C. J., \& Zak, P. J. (2025). Testosterone
+  administration induces a red shift in Democrats. \emph{Brain and
+  Behavior, 15}, e70651. \url{https://pubmed.ncbi.nlm.nih.gov/40619991}}.
+The mechanism is no longer mystical --- particles on the Leydig cell,
+the receptor wire downregulated\footnote{Jin, H., Yan, M., Pan, C., Liu,
+  Z., Sha, X., Jiang, C., et al.~(2021). Reproductive toxicity of
+  chronic exposure to polystyrene microplastics and the molecular
+  mechanism of decrease in testosterone levels in male mice. Preprint
+  (posted July 2021; review status at time of writing).
+  \url{https://www.researchsquare.com/article/rs-689230/v1}}. And the
+dial has been moved in the same direction in three countries and 1
+million men\footnote{Travison, T. G., Araujo, A. B., O'Donnell, A. B.,
+  Kupelian, V., \& McKinlay, J. B. (2007). A population-level decline in
+  serum testosterone levels in American men. \emph{The Journal of
+  Clinical Endocrinology \& Metabolism, 92}(1).
+  \url{https://pubmed.ncbi.nlm.nih.gov/17062768}}\footnote{Perheentupa,
+  A., Mäkinen, J., Laatikainen, T., Vierula, M., Skakkebaek, N. E.,
+  Andersson, A. M., \& Toppari, J. (2013). A cohort effect on serum
+  testosterone levels in Finnish men. \emph{European Journal of
+  Endocrinology, 168}(2). \url{https://pubmed.ncbi.nlm.nih.gov/23161753}}\footnote{Santi,
+  D., Spaggiari, G., Furini, C., et al.~(2025). Temporal trends in serum
+  testosterone and luteinizing hormone levels indicate an ongoing
+  resetting of hypothalamic-pituitary-gonadal function in healthy men: A
+  systematic review. \emph{Journal of Endocrinological Investigation,
+  48}, 2721--2734.
+  \url{https://link.springer.com/article/10.1007/s40618-025-02671-9}}.
+Conjecture, labeled: a testimony thinner by cohort will speak more
+softly in whatever room the hormone was ever speaking in --- including
+this one. The bridge is mine. I said so on purpose.
+
+They named it already, years before the big reviews. A Canadian
+documentary, one hour, 2008: \emph{The Disappearing Male} --- the
+decades of rising genital deformities, low sperm counts, sperm
+abnormalities and testicular cancer, and what many doctors and
+researchers then suspected was causing it\footnote{\emph{The
+  Disappearing Male} (2008). Directed by Marc de Guerre. Documentary,
+  Canada, 60 min. \url{https://www.imdb.com/title/tt1339589}}. A
+documentary title is not an argument. It is a thermometer --- you learn
+how warm a thing has become by what is allowed to be a title.
+
+\emph{Solid witness} --- that is what testosterone translates to, and
+the testicle that makes it takes its name from the same word for
+witness, whichever story of the naming you believe. What this literature
+says, in d-values and nanomoles, is that the witness in the ordinary man
+is thinner than his grandfather's at the same age, and the pituitary is
+not shouting about it; that particles the size of a cell's furniture are
+found sitting on the cells that speak it; that the plastic was never
+bonded to anything, only parked, and parked things leave. The testimony
+in your blood is not all yours.
+
+\clearpage
+\section*{Notes}
+\theendnotes
+
+\end{document}

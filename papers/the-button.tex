@@ -1,0 +1,327 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{qcs}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{endnotes}
+\let\footnote\endnote
+\renewcommand{\makeenmark}{\textsuperscript{\theenmark}\hspace{0.6ex}}
+\renewcommand{\enotesize}{\small}
+\renewcommand{\notesname}{Notes}
+\usepackage[letterpaper,left=3.2cm,right=3.2cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black!60}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\newcommand{\titleset}[4]{\begin{center}{\LARGE\bfseries #1}\\[6pt]{#2}\\[6pt]{#3}\\[3pt]{\small\itshape #4}\end{center}\vspace{6pt}\hrule height 0.4pt\vspace{12pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\titleset{The Button}{2026-12-03}{Robert J. Moore}{rjmoore.cx}
+
+The world runs worst on the men who read it best, and the fog on the
+glass was the treatment's own working assumption.
+
+So the experiment came, and it was called depressive realism, and for
+fifty years it tried to prove the fog runs the other way.\footnote{Moore,
+  J. T., \& Fresco, D. J. (2012). Depressive realism: A meta-analytic
+  review. \emph{Clinical Psychology Review, 32}(6).
+  \url{https://doi.org/10.1016/j.cpr.2012.05.004}} It mostly failed.
+What is left is worth more than the claim did.
+
+Alloy and Abramson set the apparatus up in 1979 and everyone since has
+been answering them.\footnote{Alloy, L. B., \& Abramson, L. Y. (1979).
+  Judgment of contingency in depressed and nondepressed students: Sadder
+  but wiser? \emph{Journal of Experimental Psychology: General, 108}(4).
+  \url{https://doi.org/10.1037/0096-3445.108.4.441}} Read the finding
+carefully: both groups were wrong. One was wrong by less. The wrongness
+is the button; the less is the whole prize, and the prize is \emph{d} =
+0.07.
+
+And I mean that number literally. \emph{d} measures the distance between
+two groups in units of their own spread --- the distance in the graph
+above, where they overlap almost until you need a microscope. A \emph{d}
+of 1 means the average depressed man sits above 84 of 100 healthy ones.
+A \emph{d} of 0.07 means he sits above 53. You would need to run the
+room hundreds of times before the tally leaned your way, and it would
+still lean the way a coin loaded three times in a hundred leans. Five
+decades and hundreds of rooms, and the wisest the depression ever got
+was 53 in 100.
+
+The button presses, or it does not; the light comes, or it does not;
+then the subject is asked what he thought his pull bought. And the man
+with his hand off the button was closest to zero.\footnote{Moore, J. T.,
+  \& Fresco, D. J. (2012). Depressive realism: A meta-analytic review.
+  \emph{Clinical Psychology Review, 32}(6).
+  \url{https://doi.org/10.1016/j.cpr.2012.05.004}} That is all optimism
+means in this literature: a hand that was never on anything, paying for
+a light it thinks it called.
+
+But watch what pooling does to poetry. When the meta-analysts ran the
+fifty years together, both groups landed above zero --- both paid for a
+light they did not call --- but the depression group landed nearer the
+door: \emph{d} = .14 against \emph{d} = .29.\footnote{Moore, J. T., \&
+  Fresco, D. J. (2012). Depressive realism: A meta-analytic review.
+  \emph{Clinical Psychology Review, 32}(6).
+  \url{https://doi.org/10.1016/j.cpr.2012.05.004}}
+
+The moderators are the essay's real content. The effect lives where the
+task has no handle. A control you can actually test --- a button that
+really does or does not light --- kills it. It lives in the open
+questions: how much do you influence your life, generally, as a person;
+and in the judgment where you are not a subject but an object --- how
+lovable you are, when the rater is a computer, or a mirror.\footnote{Moore,
+  J. T., \& Fresco, D. J. (2012). Depressive realism: A meta-analytic
+  review. \emph{Clinical Psychology Review, 32}(6).
+  \url{https://doi.org/10.1016/j.cpr.2012.05.004}}
+
+Read what the nails do to the sentence. McKendree and Scogin gave the
+words a ruler --- rate, on a scale, how much your symptoms let you
+control things --- and the gradient came back: more depression, less
+illusion.\footnote{McKendree, J. P., \& Scogin, F. R. (2000). Depressive
+  realism: Effects of depression severity and interpretation time.
+  \emph{Current Psychology, 19}(1).
+  \url{https://doi.org/10.1007/s12144-000-1021-x}} And Yeh and Liu ran
+the same design on people with diagnosed illness, and the healthy group
+brought its usual sparkle to the room while the patient left it at the
+door.\footnote{Yeh, I.-H., \& Liu, Y.-C. (2007). Depressive realism:
+  Evidence from false interpersonal perception. \emph{Journal of Social
+  and Clinical Psychology, 26}(5).
+  \url{https://doi.org/10.1521/jscp.2007.26.5.551}} The room where the
+fog gets thinned is the room where the man has something to lose by
+lying.
+
+\begin{figure}
+\centering
+\includegraphics[width=3.2in,height=\textheight,keepaspectratio,alt={Close and warm, and it knew I was there}]{/home/blue/hugo/content/essays/the-button/eyes.jpg}
+\caption{Close and warm, and it knew I was there}
+\end{figure}
+
+So the instrument bends toward realism at the only scale that has ever
+meant anything to anybody, and it is still a rounding error. Fine. Then
+the mechanism took the wheel, because nobody could leave a beautiful
+mechanism alone. Blanco set the true button on the table, a real
+fifty-fifty --- and the sad students played it exactly right and the
+healthy students inflated it.\footnote{Blanco, S., Saenz, M., \& Huici,
+  C. (2011). Mediating Role of Activity Level in the Depressive Realism
+  Effect. \emph{Spanish Journal of Psychology, 14}(1).
+  \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC3459889/}} Then the lab
+moved the lever to the other side of the body. It cut the real button's
+power to nothing, so the only control signal left in the room was the
+hand on the pad. And the mindless group --- the students wired to a
+button that did nothing --- reported themselves as if the button had
+real power over their lives.\footnote{Blanco, S., Saenz, M., \& Huici,
+  C. (2011). Mediating Role of Activity Level in the Depressive Realism
+  Effect. \emph{Spanish Journal of Psychology, 14}(1).
+  \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC3459889/}} The healthy
+mind plays a game with the lightbulb. That is all optimism means in this
+literature: a game. And the sad mind, given the same toy, declined to
+play --- not because it saw truly, but because the only cause it trusted
+was the one its own hand could feel.
+
+The mechanism ate the phenomenon. Fifty years of depressive realism
+reduced to an arithmetic of inaction --- but the arithmetic is clean,
+and it rhymes with the church, and I will not pretend otherwise. To be
+pressed down is to stop pressing; the man with his hand off the button
+was closest to zero because the room finally contained one honest cause,
+and it was his. Every tradition that ever promised clear sight told the
+man to sit still first; the lab wired a pad to a pad and got the same
+result at laboratory scale. But the experiment has a seam in it now that
+nobody built --- \emph{why does the hand come off?} --- and that seam
+runs to a building the lab does not enter.
+
+The lab could install the weather. Alloy, Abramson and Viscusi put 40
+healthy women and 40 depressed ones in the button room and gave some of
+each elation before anything was touched, and sadness to the
+rest.\footnote{Alloy, L. B., Abramson, L. Y., \& Viscusi, D. (1981).
+  Induced mood and the illusion of control. \emph{Journal of Personality
+  and Social Psychology, 41}(6).
+  \url{https://doi.org/10.1037/0022-3514.41.6.1129}} The game followed
+the weather: the depressives made temporarily elated showed the
+illusions of control normally observed in nondepressives.\footnote{Allan,
+  C. L., et al.~(2007). The sad truth about depressive realism in
+  semantic priming. \emph{Cognition and Emotion, 21}(5).
+  \url{https://doi.org/10.1080/17470210601002686}} Which means the
+honest sentence is the ugly one: the game is not the depression's, and
+it is not the health's. It belongs to whichever weather is installed ---
+and the authors admitted their own result cuts both ways, warning that
+therapy which thins the fog may hand the man the button right
+back.\footnote{Alloy, L. B., Abramson, L. Y., \& Viscusi, D. (1981).
+  Induced mood and the illusion of control. \emph{Journal of Personality
+  and Social Psychology, 41}(6).
+  \url{https://doi.org/10.1037/0022-3514.41.6.1129}}
+
+And the weather does something else the slogan never mentions. The
+careful version of ``happy makes you stupid'' would be this: some
+positive moods make people lean on quick, intuitive processing in
+certain situations, and certain kinds of errors go up.\footnote{Isen, A.
+  M., \& Means, J. R. (1983). The influence of positive affect on
+  decision-making strategy. \emph{Social Cognition, 2}(1).
+  \url{https://doi.org/10.1521/soco.1983.2.1.18}} But that same weather
+supports flexibility, and it does not make a man careless when the room
+he is in holds anything he cares about.\footnote{Isen, A. M. (2001). An
+  influence of positive affect on decision making in complex real life
+  situations: An explanation and suggestions for future research.
+  \emph{Cognición, Legalidad y Estudios Sociales, 4}.
+  \url{https://www.psychologie.uni-heidelberg.de/ae/allg/mitarb/ms/Isen_2001.pdf}}
+The work Isen's group started in 1982 was about how a good mood changes
+the way a man goes about a decision --- how he searches, what strategy
+he picks --- not that he picks wrong.\footnote{Isen, A. M., Means, J.
+  R., Patrick, R., \& Nowicki, G. (1982). Some factors influencing
+  decision-making strategy and risk taking. In A. H. Fisher, J. Reason
+  \& A. F. Wright (Eds.), \emph{Decision Research: Psychology,
+  Econometrics and Artificial Intelligence: Trends and Overlaps} (Vol.
+  2). Springer.
+  \url{https://www.taylorfrancis.com/chapters/edit/10.4324/9781315802756-14}}
+Bless ran the mindlessness study and found it conditional: happy people
+lean on scripts, on the general case --- and can be stopped cold by a
+detail that does not fit, if somebody prompts them to care.\footnote{Bless,
+  H., et al.~(1996). Mood and the use of scripts: Does a happy mood
+  really lead to mindlessness? \emph{Journal of Personality and Social
+  Psychology, 71}(4). \url{https://doi.org/10.1037/0022-3514.71.4.665}}
+And when the gambling room ran a streak of luck through the lab instead
+of one mood on a card, good fortune made the next bet \emph{smaller},
+not bigger --- the house money effect died right there, and the authors
+said the result could not readily be explained by feeling
+richer.\footnote{Schneider, S., Kauffman, S., \& Ranieri, A. (2016). The
+  effects of surrounding positive and negative experiences on risk
+  taking. \emph{Judgment and Decision Making, 11}(6).
+  \url{https://doi.org/10.1017/s1930297500004538}}
+
+That is as close as the science gets to the room the slogan was actually
+about, and the honesty lands here: every study so far is weather that
+lasts ten minutes. Nobody has ever wired a man who just got the woman,
+the job, the house. The nearest the lab gets is the couples lab, and it
+is worth reading once. Murray, Holmes and Griffin followed new romances
+as they progressed, and the ones who idealized their partner --- who saw
+them a shade better than they were --- were the ones whose relationships
+survived, and whose vision came true.\footnote{Murray, S. L., Holmes, J.
+  G., \& Griffin, D. W. (1996). The self-fulfilling nature of positive
+  illusions in romantic relationships: Love is not blind, but prescient.
+  \emph{Journal of Personality and Social Psychology, 71}(6).
+  \url{https://doi.org/10.1037/0022-3514.71.6.1155}} The fog did not lie
+in that room. It built. So the slogan can be kept, but only after the
+weather has been read twice: happy does not make you stupid. It makes
+you fast, and it makes you cheap about precision --- unless the decision
+is personal, in which case it does neither.\footnote{Forgas, J. P.
+  (1989). Mood effects on decision making strategies. \emph{European
+  Journal of Social Psychology, 19}(7).
+  \url{https://psycnet.apa.org/record/1991-20459-001}} The fog that
+thins is the fog with something to lose. The lab proved that much, then
+went home.
+
+The Church never needed the lab to tell it the smacked man sees. It
+knew. ``The Lord is nigh unto them that are of a contrite heart: and he
+will save the humble of spirit.''\footnote{The Holy Bible, Douay-Rheims
+  Version, Psalm 33:19 (Vulgate numbering; 34:18 in Protestant
+  numbering).
+  \url{https://www.biblegateway.com/passage/?search=Psalm+34\%3A18-19\&version=DRB}}
+The difference is the mechanism, and the lab got it backwards. The lab
+said the hand comes off by weather --- installed, gone by Thursday. The
+Church says the hand comes off by choice, and the choice is called
+practice. The stillness that sees is a \emph{practiced} stillness, not
+an installed one; that is the entire distance between the lab and the
+sacristy, and it is why the lab's sentence is \emph{happier is dumber}
+while the Church's is \emph{the humble and the contrite He disdains
+not}. The lab's man is a weathervane. The Church's man is a hand, and
+the hand is off the button on purpose.
+
+That is where this paper comes back. The two accounts are one mechanism
+in different clothes: to be pressed down is to stop pressing; the man
+with his hand off the button was closest to zero because the room
+finally contained one honest cause, and it was his. \emph{d} = 0.07 is
+the most God the experiment can see --- which is not nothing, because
+zero is where honesty starts. Every tradition that ever promised clear
+sight told the man to sit still first. The lab simply proved it on a
+smaller animal.
+
+And the word. \emph{Realism} here has nothing to do with the phone, the
+street, the field. From the Latin \emph{deprimere} --- to press down.
+The depressed man is the man who has been pressed down; and the press is
+exactly what removes the hand; and the hand off the button is the only
+clean cause this literature ever produced. The essay's whole claim, in a
+word that means \emph{pushed}, and a hand that stopped. Lab and church
+agree on the mechanism and disagree on one point only, and it is the
+whole point: whether the hand came off by weather, or came off by
+prayer. The lab cannot answer. It measures what the hand does while it
+is still on.
+
+And zero is what a fact is.
+
+\clearpage
+\section*{Notes}
+\theendnotes
+
+\end{document}

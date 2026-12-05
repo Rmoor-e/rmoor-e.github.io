@@ -1,0 +1,160 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{qcs}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{endnotes}
+\let\footnote\endnote
+\renewcommand{\makeenmark}{\textsuperscript{\theenmark}\hspace{0.6ex}}
+\renewcommand{\enotesize}{\small}
+\renewcommand{\notesname}{Notes}
+\usepackage[letterpaper,left=3.2cm,right=3.2cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black!60}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\newcommand{\titleset}[4]{\begin{center}{\LARGE\bfseries #1}\\[6pt]{#2}\\[6pt]{#3}\\[3pt]{\small\itshape #4}\end{center}\vspace{6pt}\hrule height 0.4pt\vspace{12pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\titleset{Write It or It Writes You}{2026-11-30}{Robert J. Moore}{rjmoore.cx}
+
+\begin{quote}
+In short, individuals who are unable to confide in others about
+extremely upsetting events must work to inhibit their behaviors,
+thoughts, and feelings. \footnote{Pennebaker, J. W., \& Beall, S. K.
+  (1986). Confronting a traumatic event: Toward an understanding of
+  inhibition and disease. \emph{Journal of Abnormal Psychology, 95}(3),
+  274--281. \url{https://doi.org/10.1037/0021-843X.95.3.274}}
+\end{quote}
+
+That is the whole pathology in one sentence, and Pennebaker is not
+describing a metaphor. Holding a secret is \emph{work}. It is measurable
+labor --- jaw, shoulders, the small continuous censorship of the face.
+And labor costs. If the trauma cannot be spoken, the body volunteers to
+carry it.
+
+Pennebaker and Beall tested this in 1986 with forty-six healthy
+undergraduates. Half wrote about genuinely traumatic life events, the
+other half about trivial things, four days running. The method was crude
+and the findings were called preliminary, and they have survived forty
+years of better methods anyway:
+
+\begin{quote}
+Overall, writing about both the emotions and the facts surrounding a
+traumatic event was associated with relatively higher blood pressure and
+negative moods following the essays, but fewer health center visits in
+the 6 months following the experiment. \footnote{Pennebaker, J. W., \&
+  Beall, S. K. (1986). Confronting a traumatic event: Toward an
+  understanding of inhibition and disease. \emph{Journal of Abnormal
+  Psychology, 95}(3), 274--281.
+  \url{https://doi.org/10.1037/0021-843X.95.3.274}}
+\end{quote}
+
+Read the order. It gets worse before it gets better. The page makes you
+pay on the day --- blood pressure up, mood down --- and then the debt
+stops compounding. The health-center visits drop for months afterward.
+His earlier surveys said the same thing in reverse: among spouses of
+suicide and accident victims, the ones who became sick were the ones who
+had not confided --- ``the less individuals confided, the more they
+ruminated.'' \footnote{Pennebaker, J. W., \& Beall, S. K. (1986).
+  Confronting a traumatic event: Toward an understanding of inhibition
+  and disease. \emph{Journal of Abnormal Psychology, 95}(3), 274--281.
+  \url{https://doi.org/10.1037/0021-843X.95.3.274}} Rumination is the
+invoice for the silence.
+
+\emph{Journal}. From the French \emph{jour}: a day. A little book of
+days. The word itself is an instruction: render the day, or the day
+renders you. What the writing does is not magic; it is translation. The
+trauma lives in the body as sensation and in the mind as shapeless
+pressure; language forces it into sequence --- subject, verb, object ---
+and sequence can be \emph{held}, which the shapeless cannot be. You
+cannot ruminate on a thing you have finished writing. There is nothing
+left to turn over; you turned it over already.
+
+I cited Pennebaker once before, in my ethnography, in defence of the
+anons: writing about your problems is tantamount to 4chan posting, and
+it reduces behavioral upsets. \footnote{Moore, R. \emph{4chan
+  Ethnography.} rjmoore.cx --- citing Pennebaker on disclosure and
+  behavioral upset.} It still stands. The kid posting at three in the
+morning, to nobody, in the dark, is doing the assignment. Bad prose
+counts. The page cannot gossip back, and that is precisely why the page
+can be told what cannot be told at the kitchen table.
+
+But now the harder thing. Our Lord's mechanics match Pennebaker's
+mechanics. \emph{Confess your sins to one another} --- not merely to
+God; to one another, aloud, to a human who is forbidden to gossip by an
+inviolable seal. The Church always knew that the unspoken thing rules,
+that absolution needs ears, that the only reliable escape from being
+written-by-the-trauma is to write it --- or speak it --- out loud, in
+order, in words, with the emotions and the facts both on the page.
+Confession is expressive writing with an eternal guarantee on the
+confidentiality clause.
+
+So, then, reader: the exam question from Pennebaker is not whether you
+are strong enough to hold it. It is whether you have ever actually said
+it. Write it or it writes you --- that is the whole of the finding. And
+say it --- that is the whole of the medicine.
+
+\clearpage
+\section*{Notes}
+\theendnotes
+
+\end{document}

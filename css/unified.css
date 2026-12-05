@@ -376,3 +376,13 @@ h1:hover .heading-anchor, h2:hover .heading-anchor, h3:hover .heading-anchor, h4
 .navigation-buttons > a:nth-child(1),.navigation-buttons > span:nth-child(1){justify-self:start}
 .navigation-buttons > a:nth-child(2),.navigation-buttons > span:nth-child(2){justify-self:center}
 .navigation-buttons > a:nth-child(3),.navigation-buttons > span:nth-child(3){justify-self:end}
+
+.print-link {
+    position: fixed; right: 14px; bottom: 118px; z-index: 5;
+    font-size: .8em; opacity: .8; text-decoration: none;
+    border: 1px solid rgba(255,255,255,.4); border-radius: 3px;
+    padding: 3px 8px; background: rgba(2,14,32,.35);
+}
+.print-link:hover { opacity: 1; }
+@media (max-width:720px){ .print-link { bottom: 74px; } }
+@media print { .print-link { display:none; } }

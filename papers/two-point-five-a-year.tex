@@ -1,0 +1,207 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{qcs}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{endnotes}
+\let\footnote\endnote
+\renewcommand{\makeenmark}{\textsuperscript{\theenmark}\hspace{0.6ex}}
+\renewcommand{\enotesize}{\small}
+\renewcommand{\notesname}{Notes}
+\usepackage[letterpaper,left=3.2cm,right=3.2cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black!60}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\newcommand{\titleset}[4]{\begin{center}{\LARGE\bfseries #1}\\[6pt]{#2}\\[6pt]{#3}\\[3pt]{\small\itshape #4}\end{center}\vspace{6pt}\hrule height 0.4pt\vspace{12pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\titleset{Two Point Five a Year}{2026-11-30}{Robert J. Moore}{rjmoore.cx}
+
+\begin{quote}
+The reasons for this association deserve investigation. \footnote{Ramrakha,
+  S., Paul, C., Bell, M. L., Dickson, N., Moffitt, T. E., \& Caspi, A.
+  (2013). The relationship between multiple sex partners and anxiety,
+  depression, and substance dependence disorders: A cohort study.
+  \emph{Archives of Sexual Behavior, 42}(5), 863--872.
+  \url{https://doi.org/10.1007/s10508-012-0053-1}}
+\end{quote}
+
+That is how the Dunedin team closed --- four hundred words of honest
+epidemiology ending in the most understated sentence in science. They
+did not say \emph{why}. They said nobody has earned the right to say
+\emph{why} yet. Read what they actually found, because the finding is
+narrower than the headlines and more interesting.
+
+The Dunedin Study is a birth cohort from Dunedin, New Zealand ---
+everyone born in 1972 and 1973, followed from the cradle to the grave's
+anteroom, assessed at every milestone. Ramrakha, Paul, and colleagues
+counted each cohort member's sex partners across three windows: eighteen
+to twenty, twenty-one to twenty-five, twenty-six to thirty-two. Then
+they checked which of them carried diagnoses of anxiety, depression, or
+substance dependence at twenty-one, twenty-six, and thirty-two ---
+logistic regression, interaction by sex, adjusted for prior mental
+health. \footnote{Ramrakha, S., Paul, C., Bell, M. L., Dickson, N.,
+  Moffitt, T. E., \& Caspi, A. (2013). The relationship between multiple
+  sex partners and anxiety, depression, and substance dependence
+  disorders: A cohort study. \emph{Archives of Sexual Behavior, 42}(5),
+  863--872. \url{https://doi.org/10.1007/s10508-012-0053-1}}
+
+Here is the part nobody quotes: the number did \textbf{not} predict
+anxiety. It did \textbf{not} predict depression. Both arms, null. The
+single outcome that moved was substance dependence --- and it moved
+hard. For women reporting two and a half or more partners per year,
+against zero to one, the adjusted odds ratios were 9.6 (4.4--20.9) at
+twenty-one, 7.3 (2.5--21.3) at twenty-six, and 17.5 (3.5--88.1) at
+thirty-two. \footnote{Ramrakha, S., Paul, C., Bell, M. L., Dickson, N.,
+  Moffitt, T. E., \& Caspi, A. (2013). The relationship between multiple
+  sex partners and anxiety, depression, and substance dependence
+  disorders: A cohort study. \emph{Archives of Sexual Behavior, 42}(5),
+  863--872. \url{https://doi.org/10.1007/s10508-012-0053-1}} Read those
+confidence intervals. That is not noise shuffling; that is a
+dose-response curve walking up the stairs, and it stayed standing after
+they adjusted for prior disorder. It held when they looked only at new
+cases. \footnote{Ramrakha, S., Paul, C., Bell, M. L., Dickson, N.,
+  Moffitt, T. E., \& Caspi, A. (2013). The relationship between multiple
+  sex partners and anxiety, depression, and substance dependence
+  disorders: A cohort study. \emph{Archives of Sexual Behavior, 42}(5),
+  863--872. \url{https://doi.org/10.1007/s10508-012-0053-1}}
+
+So the honest summary is not ``casual sex causes mental illness.'' The
+honest summary is: within mental illness's family, it was the addiction
+wing that answered the door.
+
+I take a sexual history now --- it is a family doctor's duty, and a
+paramedic's reflex --- and the number has always read to me as a flag,
+not a mechanism. A flag says: look further, do not conclude. Conjecture,
+labeled: the same engine that runs up a partner count ---
+sensation-seeking, the inability to sit still inside one's own skull,
+the endless reach for the next dose --- runs up a bottle count. The
+partners may not cause the addiction. They may be the addiction, early,
+wearing better clothes. And the null arms matter as much as the positive
+one: if a variable truly measured sin's arithmetic or loneliness or
+attachment, it should predict \emph{all} three outcomes, not only the
+one whose name contains the word \emph{dependence}.
+
+Calhoun ran the same experiment with the honesty of a madman, and
+printed the answer at the bottom of the pen. \emph{Universe}. From unum
+and vertere: turned into one. John Calhoun's mouse universe at the
+National Institute of Mental Health was a big pen with everything in it
+--- unlimited food, unlimited water, perfect bedding, no predators, no
+disease, nothing to do but eat, rest, and breed. He seeded it with a few
+dozen healthy animals in 1968. The population exploded, thinned its
+growth, peaked at roughly twenty-two hundred, and then died out anyway.
+Extinction --- not from want of anything, but from the pen itself.
+\footnote{Calhoun, J. B. (1973). \emph{Deathlands: A Study of the First
+  Death} --- Universe 25 and the later universes, National Institute of
+  Mental Health; summaries as documented in \emph{The Scientist},
+  ``Universe 25 Experiment,'' and encyclopedic accounts of the
+  mouse-universe series (pen begun 1968; peak population approximately
+  2,200; extinction).}
+
+Before that last mouse drew its last breath, the behavior went first,
+and that is the part Calhoun coined a name for: the behavioral sink.
+\footnote{\emph{Behavioral sink} --- the term Calhoun coined for the
+  collapse in behavior he attributed to overpopulation, from his
+  brown-rat experiments of 1958--1962 onward.
+  \url{https://en.wikipedia.org/wiki/Behavioral_sink}} Courtship broke
+down. Males either fought without reason or dropped out entirely ---
+withdrew from every role, ate, slept, groomed, and would not be moved;
+the withdrawn females became the most handsome animals in the pen, sleek
+and silent and alone, and they let the courtship die at the door.
+Dunedin watches one thread of that machinery fail in living people ---
+the addiction thread, the one that predicts. Calhoun built the loom and
+watched every thread fail at once, at the species level, with the
+confounds locked out and the doors shut.
+
+That is the comparison and it is the contrast in the same stroke.
+Dunedin is correlational and cautious: the number flags something and
+declines to say what. Calhoun is deterministic and total: given
+abundance and no purpose, the first death --- the one inside the living
+animal --- arrives on time, and the second death merely files the
+paperwork. And the caveat lives here too, so let me label it honestly:
+extrapolating mice to men is conjecture, and Calhoun's own reading ---
+that the pen killed them through the sheer frequency of contact rather
+than the space in it, that a society runs out of ways to be an animal
+long before it runs out of square footage --- is a reading, not a law.
+Men are not mice. The pen had no Sabbath in it, no parish, no altar, and
+no door. \footnote{Calhoun, J. B. (1973). \emph{Deathlands: A Study of
+  the First Death} --- Universe 25 and the later universes, National
+  Institute of Mental Health; summaries as documented in \emph{The
+  Scientist}, ``Universe 25 Experiment,'' and encyclopedic accounts of
+  the mouse-universe series (pen begun 1968; peak population
+  approximately 2,200; extinction).}
+
+The Catholic does not need this paper. But the physician does, because
+the paper forbids the cheap sermon and commands the harder question. The
+number in the chart is a door; most doctors stop at the door. The
+Dunedin authors would have you walk through --- and they would have you
+admit, first, that nobody yet knows what is on the other side.
+
+Two point five a year. Memorize the number. Not because it condemns
+anyone --- because it predicts something, and it predicts it
+\emph{specifically}, and specificity is where the medicine lives.
+
+\clearpage
+\section*{Notes}
+\theendnotes
+
+\end{document}
