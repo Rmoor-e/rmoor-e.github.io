@@ -36,21 +36,6 @@
 }{% if KOMA class
   \KOMAoptions{parskip=half}}
 \makeatother
-\usepackage{graphicx}
-\makeatletter
-\newsavebox\pandoc@box
-\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
-  \sbox\pandoc@box{#1}%
-  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
-  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
-  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
-  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
-  \else\usebox{\pandoc@box}%
-  \fi%
-}
-% Set default figure placement to htbp
-\def\fps@figure{htbp}
-\makeatother
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
@@ -162,12 +147,6 @@ door.\footnote{Yeh, I.-H., \& Liu, Y.-C. (2007). Depressive realism:
   \url{https://doi.org/10.1521/jscp.2007.26.5.551}} The room where the
 fog gets thinned is the room where the man has something to lose by
 lying.
-
-\begin{figure}
-\centering
-\includegraphics[width=3.2in,height=\textheight,keepaspectratio,alt={Close and warm, and it knew I was there}]{/home/blue/hugo/content/essays/the-button/eyes.jpg}
-\caption{Close and warm, and it knew I was there}
-\end{figure}
 
 So the instrument bends toward realism at the only scale that has ever
 meant anything to anybody, and it is still a rounding error. Fine. Then
@@ -321,7 +300,6 @@ is still on.
 And zero is what a fact is.
 
 \clearpage
-\section*{Notes}
 \theendnotes
 
 \end{document}

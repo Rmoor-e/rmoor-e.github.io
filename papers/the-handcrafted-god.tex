@@ -36,21 +36,6 @@
 }{% if KOMA class
   \KOMAoptions{parskip=half}}
 \makeatother
-\usepackage{graphicx}
-\makeatletter
-\newsavebox\pandoc@box
-\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
-  \sbox\pandoc@box{#1}%
-  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
-  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
-  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
-  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
-  \else\usebox{\pandoc@box}%
-  \fi%
-}
-% Set default figure placement to htbp
-\def\fps@figure{htbp}
-\makeatother
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
@@ -90,8 +75,6 @@
 \begin{document}
 
 \titleset{The Handcrafted God}{2026-12-06}{Robert J. Moore}{rjmoore.cx}
-
-\includegraphics[width=3.2in,height=\textheight,keepaspectratio]{/home/blue/hugo/content/essays/the-handcrafted-god/woman-typing.jpg}\{width=3.2in\}
 
 For the record: the machine works. It works well, and I am not one of
 those pretending otherwise. It has beaten DuckDuckGo and Google and the
@@ -365,8 +348,6 @@ handcrafted lowercase-``g'' god, and we are the ones enthralled.
 allowed to say it: \emph{eidōlon}, the Greek --- an image, a likeness, a
 phantom.{]} We did not make it in his likeness. We made it in ours.
 
-\includegraphics[width=3.2in,height=\textheight,keepaspectratio]{/home/blue/hugo/content/essays/the-handcrafted-god/phones-crowd.jpg}\{width=3.2in\}
-
 One day some people will realize that their whole life passed them by.
 One day a bunch of young men and young women will realize they did not
 build a family. One day a generation of angry young people will burn
@@ -436,7 +417,6 @@ original had, which is someone on the other end who is not you.
 Morality can never enforce change.
 
 \clearpage
-\section*{Notes}
 \theendnotes
 
 \end{document}
