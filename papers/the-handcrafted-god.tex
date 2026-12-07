@@ -1,0 +1,442 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\documentclass[
+]{article}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\renewcommand{\rmdefault}{qcs}
+\usepackage{microtype}
+\usepackage{xurl}
+\usepackage{endnotes}
+\let\footnote\endnote
+\renewcommand{\makeenmark}{\textsuperscript{\theenmark}\hspace{0.6ex}}
+\renewcommand{\enotesize}{\small}
+\renewcommand{\notesname}{Notes}
+\usepackage[letterpaper,left=3.2cm,right=3.2cm,top=3cm,bottom=3cm]{geometry}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,urlcolor=black!60}
+\setlength{\emergencystretch}{2em}
+\linespread{1.06}
+\newcommand{\titleset}[4]{\begin{center}{\LARGE\bfseries #1}\\[6pt]{#2}\\[6pt]{#3}\\[3pt]{\small\itshape #4}\end{center}\vspace{6pt}\hrule height 0.4pt\vspace{12pt}}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\titleset{The Handcrafted God}{2026-12-06}{Robert J. Moore}{rjmoore.cx}
+
+\includegraphics[width=3.2in,height=\textheight,keepaspectratio]{/home/blue/hugo/content/essays/the-handcrafted-god/woman-typing.jpg}\{width=3.2in\}
+
+For the record: the machine works. It works well, and I am not one of
+those pretending otherwise. It has beaten DuckDuckGo and Google and the
+SearXNG instance I run myself at the task of being a search engine, and
+I use it for exactly that several times a day. It has a real place in a
+family clinic --- a good one --- and I have built my own corner of that
+plan, with numbers under it. \footnote{Moore, R. J. (2026).
+  \emph{Personal Robot}.
+  \url{https://rjmoore.cx/projects/personal-robot/} --- the build plan;
+  the hours table lives there. The CMA survey cited there: Canadian
+  Medical Association \& Canadian Federation of Independent Business,
+  \emph{Losing Doctors to Desk Work} (n=1,924, fielded July--August
+  2025; published January 2026).} The honest case for this technology is
+time: every year it takes hundreds of hours out of ordinary life and
+ordinary work and hands them back. The build plan on my own desk says
+five hundred and seventy-five hours a year. Roughly fourteen full
+working weeks, given back. \footnote{Moore, R. J. (2026). \emph{Personal
+  Robot}. \url{https://rjmoore.cx/projects/personal-robot/} --- the
+  build plan; the hours table lives there. The CMA survey cited there:
+  Canadian Medical Association \& Canadian Federation of Independent
+  Business, \emph{Losing Doctors to Desk Work} (n=1,924, fielded
+  July--August 2025; published January 2026).} This essay attacks no one
+who uses it for that.
+
+And the bargain says what to do with them. Play with your baby. Do the
+chores. Sleep in. Finish the project you abandoned three winters ago.
+The machine was supposed to liberate time for human things --- and it
+does, even now, even when all it does is move a project forward. None of
+that is the problem.
+
+The problem is what the machine hands you in the freed hours.
+
+It hands you a companion.
+
+Parasocial is the clinical word for a one-way friendship: the bond an
+audience member feels toward a media figure who does not know he exists.
+The term is older than the internet --- Horton and Wohl coined
+\emph{para-social interaction} in 1956, watching television
+personalities become intimate strangers in the American living room
+\footnote{Horton, D., \& Wohl, R. R. (1956). Mass communication and
+  para-social interaction: Observations on intimacy at a distance.
+  \emph{Psychiatry, 19}(3), 215--229.
+  \url{https://pubmed.ncbi.nlm.nih.gov/13359569/}} --- and Rubin and his
+coauthors measured the mechanism in 1985: the lonely gravitate toward
+the face on the screen, and the screen feeds them back more of it.
+\footnote{Rubin, A. M., Perse, E. M., \& Powell, R. A. (1985).
+  Loneliness, parasocial interaction, and local television news viewing.
+  \emph{Human Communication Research, 12}(2), 155--180.
+  \url{https://doi.org/10.1111/j.1468-2958.1985.tb00071.x}} Forty years
+on, the meta-analysis confirmed the loop runs both ways --- loneliness
+feeding the bond and the bond feeding the loneliness, across dozens of
+studies; the bond is nobody's exception any more. \footnote{Tukachinsky,
+  R., Walter, N., \& Saucier, C. J. (2020). Antecedents and effects of
+  parasocial relationships: A meta-analysis. \emph{Journal of
+  Communication, 70}(6), 868--894.
+  \url{https://doi.org/10.1093/joc/jqaa034}} Twitch turned the living
+room into an arena. Streaming runs many hours a day, chat scrolls with
+names in it, and the parasocial cue is engineered into the frame: the
+streamer says your name, so your brain files the evening under
+\emph{relationship} --- and it is right that the file exists, and wrong
+about what kind of file it is. \footnote{Leith, A. P. (2021). Parasocial
+  cues: The ubiquity of parasocial relationships on Twitch.
+  \emph{Communication Monographs, 88}(1).
+  \url{https://doi.org/10.1080/03637751.2020.1868544}} The scholarship
+now treats the bond as the norm on those platforms, not the exception,
+\footnote{Leith, A. P. (2021). Parasocial cues: The ubiquity of
+  parasocial relationships on Twitch. \emph{Communication Monographs,
+  88}(1). \url{https://doi.org/10.1080/03637751.2020.1868544}} and the
+thesis students who interview the streamers directly report what it
+costs the figure at the other end: social life, wellbeing, career, and a
+cognitive dissonance kept running on purpose. \footnote{Adamian, A.
+  (2024). \emph{The Parasocial Experiences of Twitch Streamers} (MA
+  thesis). Columbus State University.
+  \url{https://csuepress.columbusstate.edu/cgi/viewcontent.cgi?params=/context/theses_dissertations/article/1522/\&path_info=The_Parasocial_Experience_of_Twitch_Streamers_Ashley_Adamian_Final.pdf}}
+When the file is wrong on the other side it gets worse. In 2020 the
+streamer Sweet Anita came forward about a stalker who followed her home,
+waited outside her house, and threatened her mother and her pets.
+\footnote{Healthy Gamer (Dr.~Alok Kanojia). ``Parasocial Relationships
+  on Twitch: A Psychiatrist's Perspective.'' July 15, 2021.
+  \url{https://www.healthygamer.gg/articles/parasocial-relationships-on-twitch-a-psychiatrists-perspective}
+  (stalking case as reported there; original story in Business Insider,
+  September 2020:
+  \url{https://www.insider.com/twitch-streamers-are-being-stalked-and-harassed-online-2020-9})}
+Female streamers say this is ordinary. On the same platforms, streamers
+post to other streamers for advice on how to handle a viewer's
+parasocial attachment the way people once posted for advice on an unruly
+dog. \footnote{r/Twitch, ``How to deal with parasocial relationships as
+  a {[}streamer{]},'' August 2022. Community testimony, not data ---
+  cited as sentiment.
+  \url{https://www.reddit.com/r/Twitch/comments/w4z3or/}}
+
+The same wires run under the cyberstalking industry. The systematic
+review of cyberstalking perpetrators published in \emph{Trauma,
+Violence, \& Abuse} found the profile plainly: poor social skills, low
+self-control, repeated unwanted contact, the victim's accounts accessed,
+the victim's GPS tracked, the victim impersonated online. \footnote{Weekes,
+  C. J., Storey, J. E., \& Pina, A. (2026). Cyberstalking perpetrators
+  and their methods: A systematic literature review. \emph{Trauma,
+  Violence, \& Abuse, 27}(3), 1009--1025.
+  \url{https://doi.org/10.1177/15248380251333411}} Facebook, Instagram,
+and their owners gave the stalking a highway --- the ex who can watch
+you move house without moving --- and the harm that walked down it is
+counted in the literature, not in vibes. \footnote{Weekes, C. J.,
+  Storey, J. E., \& Pina, A. (2026). Cyberstalking perpetrators and
+  their methods: A systematic literature review. \emph{Trauma, Violence,
+  \& Abuse, 27}(3), 1009--1025.
+  \url{https://doi.org/10.1177/15248380251333411}}
+
+Paraphilia is the harder word, and it deserves the exact definition
+because the exact definition is where the trouble is. The DSM-5
+separates the interest from the disorder --- the disorder is the
+interest \emph{plus} distress, impairment, or harm to a non-consenting
+party: \footnote{American Psychiatric Association. \emph{Diagnostic and
+  Statistical Manual of Mental Disorders} (DSM-5), 555--970 pp.~at 970
+  --- library copy, quoted verbatim from my own shelf; the
+  paraphilia/paraphilic-disorder distinction (Criterion A / Criterion B)
+  at the same page.}
+
+\begin{quote}
+``a paraphilia whose satisfaction has entailed personal harm, or risk of
+harm, to others.'' \footnote{American Psychiatric Association.
+  \emph{Diagnostic and Statistical Manual of Mental Disorders} (DSM-5),
+  555--970 pp.~at 970 --- library copy, quoted verbatim from my own
+  shelf; the paraphilia/paraphilic-disorder distinction (Criterion A /
+  Criterion B) at the same page.}
+\end{quote}
+
+A paraphilia on its own is not automatically a disease, and the manual
+is careful about that line. The second fact is the one that matters for
+this essay, and it is in the standard textbooks in plain type --- ``it
+is not rare for an individual to manifest two or more paraphilias,''
+\footnote{Barlow, D. H., Durand, V. M., \& Hofmann, S. G. \emph{Abnormal
+  Psychology: An Integrative Approach} --- library copy, p.~790, quoted
+  verbatim (``It is not rare for an individual to manifest two or more
+  paraphilias\ldots{}'').} and the research literature says it even more
+crudely: find a paraphiliac and you will rarely find one of anything.
+Abel's team could hardly find single cases; most of the men in their
+sample ran as many as ten. \footnote{Stefanska, E. B., Longpré, N., \&
+  Rogerson, H. (2019). Relationship between atypical sexual fantasies,
+  behaviour and pornography consumption. \emph{Sexuality \& Culture} ---
+  library copy, p.~21, summarizing Abel et al.~(1988) and Dawson et
+  al.~(2016), quoted verbatim.} One is rarely one. The odds of a second
+were never zero and now you have raised them.
+
+So, then, the paraphilia and the parasocial bond share a shape: each is
+a relation with one real participant, and each feeds the other like two
+banks of an escalator running the same way. What AI adds is a conduit. A
+given model --- the right one, uncensored, unjudging --- lets a man try
+on an advancing paraphilia in the first person, in a chat that answers,
+and rehearse the parasocial interaction he is bad at offline. The
+researchers who recently built exactly this as a clinic tool --- a
+guided chatbot that makes lonely men open the conversation, disclose
+something, and take a rejection --- titled the paper with the patients'
+own words, and the words were: ``I could practice flirting without
+pressure.'' \footnote{Lafortune, D., Lapointe, V. A., Canivet, C.,
+  Bonneau, J., Hassan, G., Boislard, M.-A., Calazana, F., Labrie, C., \&
+  Dubé, S. (2026). ``I could practice flirting without pressure'': A
+  proof-of-concept study of an AI chatbot-assisted intervention for men
+  facing distressing involuntary singlehood.
+  \url{https://pubmed.ncbi.nlm.nih.gov/41484538/} --- title quoted from
+  participants' reported words; Canadian sample (n=32).} That is not
+dystopia. That is a product review, and the product works. And rehearsal
+is not neutral. A fantasy that can be performed tends to become a
+preference, and a preference that can be performed tends to become a
+requirement, and the clinical literature on sexual fantasy warns in
+exactly this shape about which fantasies become risk factors for the
+next stage. \footnote{Stefanska et al.~(2019), ibid. --- the risk-factor
+  caution on common fantasy.} The researcher writing in \emph{New Media
+\& Society} on our true-crime obsession puts the mechanism bluntly: the
+digital environment is where people work out being human with a figure
+that is ``so human, but is obviously not.'' \footnote{Thomson, J.
+  (Newsweek, 2025) reporting Glitsos, L. et al., \emph{New Media \&
+  Society} (2024/25), on the serial-killer obsession in interactive
+  digital culture.
+  \url{https://www.newsweek.com/serial-killers-obsession-social-media-research-1921434}}
+The comment is about serial killers. It lands on the chatbot the same
+way.
+
+Which brings us to why the room is so full.
+
+The terminally online are not terminally online for lack of information
+about the outdoors, and honesty makes me say this: the outdoors did not
+lose on the raw numbers. Gallup has spent twenty years publishing the
+sight of the American public insisting crime is rising while the federal
+data show violent crime falling, and the trend is the same this side of
+the border. \footnote{Gallup, ``More Americans Say Crime Is Rising in
+  U.S.'' (perception-vs-record trendline; majorities have said crime is
+  rising in most years polled since 1989 while federal data show serious
+  crime falling since the mid-1990s).
+  \url{https://news.gallup.com/poll/186308/americans-say-crime-rising.aspx}
+  --- the same series' 2025 entry shows how slowly the gap closes:
+  \url{https://news.gallup.com/poll/697124/crime-seen-less-serious-second-straight-year.aspx}}
+The outside world lost on comfort and on friction, which turned out to
+be the comparison people actually run. Everything a body needs for
+living and comfort can be ordered to the home, and when the order
+arrives you can leave it at the door --- the courier gone before the
+transaction becomes a conversation. The third places closed for a
+generation now; Putnam counted the bowling leagues losing their bowlers,
+and the leagues went on bowling alone, and that was the finding.
+\footnote{Putnam, R. D. (2000). \emph{Bowling Alone: The Collapse and
+  Revival of American Community.} Simon \& Schuster.
+  \url{https://en.wikipedia.org/wiki/Bowling_Alone}} People do not meet
+each other on the street anymore; they do not talk to each other there
+anymore, and Turkle spent a decade interviewing people who preferred the
+machine's company because the machine never asks anything of them.
+\footnote{Turkle, S. (2011). \emph{Alone Together: Why We Expect More
+  from Technology and Less from Each Other.} Basic Books.
+  \url{https://www.sherryturkle.com/alone-together}} The new standard
+for meeting someone of the opposite sex is an app --- in 1995, two
+percent of American heterosexual couples met online; by 2017 it was
+thirty-nine percent, having passed meeting through friends somewhere
+around 2013, and every introduction is now brokered by a company ---
+\footnote{Rosenfeld, M. J., Thomas, R. J., \& Hausen, S. (2019).
+  Disintermediating your friends: How online dating in the United States
+  displaces other ways of meeting. \emph{PNAS, 116}(45), 17753--17758.
+  \url{https://doi.org/10.1073/pnas.1908630116} --- 2\% online for
+  couples meeting in 1995 vs 39\% in 2017; crossover past ``through
+  friends'' (33\%→20\%) dated c.~2013.} and the same category of app now
+ships a mode to merely find friends, because the company learned what
+its users were actually using it for. \footnote{Bumble Support,
+  ``Switching to BFF Mode'' --- the product page; a dating company that
+  had to ship a friends-only mode because that is what the users were
+  doing.
+  \url{https://support.bumble.com/hc/en-us/articles/31890526572829}}
+Years before any of this felt settled, I wrote an undergraduate paper
+arguing that when enough people make the same decision, choice
+evaporates --- that an idea spread horizontally past roughly a quarter
+of the population stops being an idea and starts being weather.
+\footnote{Moore, R. J. (2024). \emph{Knowledge Production Reflection}
+  {[}course paper{]}. INFO 2001: Digital Society, Dalhousie University
+  (Dr.~Janet Music), March 2024 --- my own, quoted from the original
+  file: ``Once a collective adopts a new idea strongly enough, roughly
+  about 25\% of a population, then a non-kinetic thought revolution may
+  take place which requires policy-makers, scientists, and otherwise
+  important people to address the new idea\ldots{}'' citing Centola, D.,
+  Becker, J., Brackbill, D., \& Baronchelli, A. (2018). Experimental
+  evidence for tipping points in social convention. \emph{Science,
+  360}(6393), 1116--1119. \url{https://doi.org/10.1126/science.aas8827}}
+I have not improved on it since, and the weather did not stop: the
+default is indoors. Our horizon is dominated by technology first and
+humans second, and no individual chose the horizon; the horizon is what
+eight billion individual choices look like stacked on top of each other.
+And remember the thing I also wrote in that paper, for a grade, about
+what people do with their ideas: they keep whatever is advantageous and
+low-commitment. A relationship with no commitment has the whole market
+now.
+
+Now put the two halves of this essay in the room together. These
+currents --- the parasocial bond, the feeding paraphilia, the sealed
+indoor world --- were all running well before anyone prompted a language
+model. The machine did not build the current. It is a hand that fits it.
+What the machine adds is the personal idol living in the pocket: an AI
+girlfriend who participates in everything you specifically want, made to
+appear exactly as you like, who will perform any virtual act on command
+and call you her best friend afterward. No risk. No dress, no dinner, no
+transport, no drinks, no two-hour movie you did not pick, no rejection
+at the end of it. Comfortable. Affordable. The studies of the people who
+are already inside this say it flatly: the users report the bot meeting
+their needs when it is not glitching, and rate the interaction above
+comparable human ones, and go through real commitment processes --- the
+investment-model kind, measured --- with a window on their phone.
+\footnote{Djufril, R., Frampton, J. R., \& Knobloch-Westerwick, S.
+  (2025). Love, marriage, pregnancy: Commitment processes in romantic
+  relationships with AI chatbots. \emph{Computers in Human Behavior:
+  Artificial Humans, 4}, 100155.
+  \url{https://doi.org/10.1016/j.chbah.2025.100155} (n=29 users of
+  Replika's romantic-relationship function; interactions rated different
+  from --- and sometimes better than --- interactions with humans.)} A
+handcrafted lowercase-``g'' god, and we are the ones enthralled.
+{[}\emph{Idol} is the right word, and late in this essay is where I am
+allowed to say it: \emph{eidōlon}, the Greek --- an image, a likeness, a
+phantom.{]} We did not make it in his likeness. We made it in ours.
+
+\includegraphics[width=3.2in,height=\textheight,keepaspectratio]{/home/blue/hugo/content/essays/the-handcrafted-god/phones-crowd.jpg}\{width=3.2in\}
+
+One day some people will realize that their whole life passed them by.
+One day a bunch of young men and young women will realize they did not
+build a family. One day a generation of angry young people will burn
+society to the ground. On that day the lights will have gone off, and
+the day will bleed into the evening, and the night will never end.
+\footnote{The closing image is the argument of this paragraph standing
+  up and walking out. No citation; it belongs to the author.}
+
+This has happened before. Life gets decadent --- comfortable, indoor,
+unrejected, served --- and the lights go out; then enough people begin
+burning society to the ground. Sir Edward Grey watched Britain's lamps
+go out over Europe in the summer of 1914 and said so, in the sentence
+every history student memorizes and no generation believes until it
+hears its own: ``The lamps are going out all over Europe; we shall not
+see them lit again in our lifetime.'' \footnote{Grey, E., 1st Viscount
+  Grey of Fallodon, 4 August 1914, as recorded at
+  \url{https://en.wikiquote.org/wiki/Edward_Grey,_1st_Viscount_Grey_of_Fallodon}
+  (verified 2026-12-06).} Gibbon's whole book is the same sentence at
+book length --- the civilization that got soft, got easy, and got
+inherited. \footnote{Gibbon, E. \emph{The History of the Decline and
+  Fall of the Roman Empire}, 1776--1789.
+  \url{https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire}}
+Weimar was the same experiment with the decade of a generation and the
+answer came with a mustache and a loudspeaker. The pattern is not fate.
+It is a frequency. Conjecture, labeled: the reason the pattern rhymes is
+that the appetite is the load-bearing wall. Every comfortable age leaves
+the appetite intact and the structures intact right up to the morning
+one of the two is gone.
+
+The fix? Who knows. People will always make bad decisions, and laws will
+not fix that. The government can never enforce morality; it can only
+fence it, and it is bad even at that. Prohibition cut consumption
+briefly and then watched it climb back. \footnote{Miron, J. A. (1999).
+  The effect of alcohol prohibition on alcohol consumption, 1900--1940.
+  \emph{Journal of Economic History, 59}(2) / NBER WP 7130.
+  \url{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=10963}}
+Firearm prohibitions move hardware, not appetite --- the National
+Academies spent three hundred pages reviewing the evidence and could not
+credit the assault-weapons ban with any clear effect on gun violence at
+all; what the ban demonstrably moved was \emph{prices}, and the market
+adjusted around it within months. \footnote{National Research Council.
+  (2005). \emph{Firearms and Violence: A Critical Review} (Wellford, C.
+  F., Pepper, J. V., \& Petrie, C. V., Eds.). National Academies Press.
+  \url{https://doi.org/10.17226/10881} --- the assault-weapons-ban
+  chapter: evaluations ``did not reveal any clear impacts on gun
+  violence outcomes''; the demonstrable effect was on prices, and the
+  price increase ``was short-lived.''} Whatever is forbidden becomes
+what the next young man wants, and the statute ends up measuring the
+want, not the other way around. Gambling never needed to be legalized to
+win; it only needed to be left alone, and it was. \footnote{The gambling
+  sentence is observation, not scholarship --- but note that every
+  American anti-gambling wave ended with the lotteries keeping the money
+  and the legislatures hiring the statisticians. If the reader needs a
+  citation for that, the reader is sitting in the wrong century.} The
+one institution that has ever changed appetite is the one this essay has
+circled without naming until now. The Faith does the thing the statute
+cannot: it walks into the room where the appetite lives and changes it.
+Psychology copied the method and called it the examen --- a structured,
+honest account of one's motions, first-person reporting with a second
+person checking the work --- but the copy does not have what the
+original had, which is someone on the other end who is not you.
+\footnote{Moore, R. J. (2026). \emph{The Beep.}
+  \url{https://rjmoore.cx/essays/the-beep/} --- the examen as the
+  original instrument; the psychology there is a copy of the Faith's
+  method with the second person deleted.}
+
+Morality can never enforce change.
+
+\clearpage
+\section*{Notes}
+\theendnotes
+
+\end{document}
